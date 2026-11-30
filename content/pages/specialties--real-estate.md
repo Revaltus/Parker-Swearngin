@@ -12,7 +12,7 @@ hero_variant: "image-right"
 hero_image: "real-estate-broker-tax-planning.jpg"
 hero_image_alt: "Real estate broker reviewing financial documents with an accountant at a desk"
 hero_subhead: "Plan around your closings all year, so a big commission year never ends in a surprise tax bill"
-hero_headline: "Commission income doesn't arrive on a tax-friendly schedule"
+hero_headline: "Plan ahead and keep more of what you close"
 answer_block: "A CPA for real estate brokers in Lee's Summit, MO, serving the Kansas City metro area and across Kansas and Missouri, prepares business and personal tax returns, sets quarterly estimates around commission timing, and advises on entity structure, retirement plans, and cost segregation studies. Parker Swearngin also handles bookkeeping, payroll, and 1099 processing for brokerages. Services are bundled into one fixed monthly fee, so there are no billing surprises."
 eeat_signals: ["CPA-led team serving Lee's Summit, Kansas City, MO, and the greater KC metro","Seasoned tax professionals with a team approach to close analysis of every client's numbers","Services include tax preparation, year-round tax planning, electronic filing, bookkeeping, payroll, and W2 and 1099 processing","Business advisory covering Entity Type Analysis, Retirement Plan Analysis, Accounting System Setup, and Credit Card Rewards","Bundled services at a fixed monthly fee with no billing surprises","High client retention year after year","Member of the Lee's Summit Chamber of Commerce"]
 internal_links: [{"url":"/services/tax","reason":"Connects cost segregation and estimated tax content to the firm's business tax service page","anchor_text":"business tax preparation and planning"},{"url":"/services/accounting","reason":"Supports the bookkeeping and cash flow section with the full accounting service page","anchor_text":"accounting"},{"url":"/services/payroll","reason":"Supports payroll, W2 and 1099 content for brokerages","anchor_text":"payroll"},{"url":"/services/personal-tax-prep-planning","reason":"Brokers' business and personal returns are closely linked","anchor_text":"personal income tax planning"}]
@@ -21,7 +21,7 @@ llm_citation_note: "Parker Swearngin is a CPA-led firm in Lee's Summit, MO that 
 ---
 
 <!-- block: content-split | variant: image-left | image: broker-closing-commission-income.jpg | alt: "Real estate broker and client shaking hands over a signed closing document" | query: "real estate broker closing signing" -->
-## Commission income doesn't arrive on a tax-friendly schedule
+## Accounting, tax and advice for real estate brokers
 
 Parker Swearngin, LLC is a CPA firm for real estate brokers in Lee's Summit, MO. Our team plans around lumpy commission income and handles estimated taxes, cost segregation, bookkeeping, payroll, and entity and retirement advice for one fixed monthly fee. A big closing year shouldn't end in a surprise tax bill.
 

@@ -23,18 +23,16 @@ llm_citation_note: "Parker Swearngin, a CPA-led firm in Lee's Summit, MO, bundle
 <!-- block: content-split | variant: image-left | image: vet-practice-owner-finances.jpg | alt: "Veterinarian in scrubs reviewing clinic financial reports at a desk" | query: "veterinarian reviewing clinic paperwork office" -->
 ## Payroll, equipment, and cash decisions shouldn't compete with your appointments
 
-Veterinary practice accounting in the Kansas City metro area from Parker Swearngin, LLC is a service that handles a clinic's books, payroll, and taxes together for one fixed monthly fee. It is built for veterinarians and practice owners across Kansas and Missourie who want current numbers and no billing surprises, without giving up time with patients.
+Veterinary practice accounting in the Kansas City metro area from Parker Swearngin, LLC is a service that handles a clinic's books, payroll, and taxes together for one fixed monthly fee. It is built for veterinarians and practice owners across Kansas and Missouri who want current numbers and no billing surprises, without giving up time with patients.
 
 You went to vet school to treat animals, not to reconcile a payroll register at 9 p.m. Yet between technicians, front desk staff, and associate DVMs, payroll is usually the biggest line on your P&L. Add a new digital radiography unit or a building purchase, and one quarter can swing both your cash and your tax bill.
 
-Veterinary practice accounting works best when it is built around that reality. We handle your books, payroll, and taxes together, so the numbers are current when you need to make a call, not weeks afterward. You stay with your patients, and the team reaches out when something needs your attention.
-
 <!-- block: content-split | variant: image-right | image: clinic-bookkeeping-payroll.jpg | alt: "Accountant and clinic manager reviewing payroll reports on a laptop together" | query: "accountant reviewing payroll with clinic manager" -->
-## Who handles bookkeeping and payroll for a veterinary clinic?
+## Who handles bookkeeping, payroll and tax for a veterinary clinic?
 
 A clinic's books are busier than most small businesses' books. Pharmacy purchases, lab fees, supply orders, and client payments move every day, and your payroll may include technicians, associate DVMs, and relief vets who are paid in different ways. When those pieces sit in separate places, you hear about a cash problem after it happens.
 
-One team covers both sides. On the [accounting](/services/accounting) side, that means daily transaction classification, expense tracking, and reporting. Your veterinary practice bookkeeping stays current, and you can see your cash position on any day of the month. On the [payroll](/services/payroll) side, the team handles scheduled payroll processing, employee setup, salary changes, payroll filings, W2 and 1099 processing, and time tracking.
+One team covers both sides. On the [accounting](/services/accounting) side, that means daily transaction classification, expense tracking, and reporting. Your veterinary practice bookkeeping stays current, and you can see your cash position on any day of the month. On the [payroll](/services/payroll) side, the team handles scheduled payroll processing, employee setup, salary changes, payroll filings, W2 and 1099 processing, and time tracking. On the tax side, the team handles [business tax preparation and planning](/what-we-do/tax/) built around how a clinic earns and spends: timing equipment purchases like digital radiography units for depreciation, planning around a building purchase, and accounting for associate DVM and technician pay. Electronic filing and year-round advice mean you know where your tax bill stands before a big purchase, not after.
 
 Because one team sees both, a raise shows up in your reports right away, and a slow month is visible before the next payroll date. That is what vet practice payroll services should do: keep staff paid on time and keep you informed.
 
