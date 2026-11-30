@@ -12,16 +12,16 @@ hero_variant: "image-right"
 hero_image: "business-tax-review-meeting.jpg"
 hero_image_alt: "Accountant and business owner reviewing tax documents together at a desk"
 hero_subhead: "Know your tax picture before year-end, so a strong year never ends in a surprise bill"
-hero_headline: "Tax preparation and electronic filing without the April scramble"
+hero_headline: "Business tax preparation and planning"
 answer_block: "Parker Swearngin provides business tax preparation to clients in Lee's Summit, MO, and the Kansas City metro area for partnerships, corporations, and pass-through entities, with secure digital document upload, review by seasoned tax professionals, e-signature, and electronic filing. Year-round tax planning and advice, including estimated quarterly taxes and entity structure analysis, is included so there are no surprise bills. Services can be bundled with accounting and payroll for one fixed monthly fee."
 eeat_signals: ["Seasoned tax professionals review every business return before filing","Team includes CPAs, including a CPA, JD, LL.M tax attorney","Experience with IRS Examinations, including documentation and response support","Business advisory covering Entity Type Analysis, Accounting System Setup, Retirement Plan Analysis, and Credit Card Rewards","High client retention year after year","Member of the Lee's Summit Chamber of Commerce","Serves Lee's Summit, Kansas City, and the surrounding Kansas and Missouri area"]
 internal_links: [{"url":"/contact","reason":"Primary page CTA for booking an intro conversation","anchor_text":"Schedule a consultation"},{"url":"/services/accounting","reason":"Connects tax work to the clean, current books behind the return","anchor_text":"accounting"},{"url":"/services/payroll","reason":"Supports payroll tax services and W2 and 1099 processing keywords","anchor_text":"payroll"},{"url":"/services/personal-tax-prep-planning","reason":"Related service for owners who also need individual returns","anchor_text":"personal tax preparation and planning"}]
-faq_block: [{"answer":"It covers returns for partnerships, corporations, S-corps, and other pass-through entities, plus secure document upload, review by seasoned tax professionals, e-signature, and electronic filing. Year-round tax advice is part of the service, so questions between filings get answered when they come up, not at the deadline.","question":"What does business tax preparation include?"},{"answer":"Most pass-through owners make four estimated payments a year, due in April, June, September, and January for calendar-year filers. The better question is how much. We project income against actual cash flow and adjust payments mid-year, so the amount matches the business instead of last year's return.","question":"How often should a small business pay estimated quarterly taxes?"},{"answer":"Usually when net profit is high enough that payroll tax savings outweigh the added cost of running payroll and filing a separate return. The answer depends on reasonable owner salary, state taxes, and your growth plans. Entity type analysis models both structures side by side with your real numbers before you elect anything.","question":"When does an LLC make sense as an S-corp?"},{"answer":"Bundled services are priced as one fixed monthly fee, so tax work, accounting, and payroll sit together without hourly billing surprises. What's included depends on the services you choose. During your consultation, the team reviews your needs and gives you a clear monthly number before you commit to anything.","question":"Does the fixed monthly fee include tax preparation?"},{"answer":"Don't ignore it, and don't reply before you understand it. Notices carry response deadlines, often 30 days. Send the notice to the team right away. We help gather documentation and prepare a response, and clean year-round records make that process faster and far less stressful.","question":"What should I do if I get an IRS notice?"}]
+faq_block: [{"question":"What does business tax preparation include?","answer":"It covers returns for partnerships, corporations, S-corps, and other pass-through entities, plus secure document upload, review by seasoned tax professionals, e-signature, and electronic filing. Year-round tax advice is part of the service, so questions between filings get answered when they come up, not at the deadline."},{"question":"How often should a small business pay estimated quarterly taxes?","answer":"Most pass-through owners make four estimated payments a year, due in April, June, September, and January for calendar-year filers. The better question is how much. We project income against actual cash flow and adjust payments mid-year, so the amount matches the business instead of last year's return."},{"question":"When does an LLC make sense as an S-corp?","answer":"Usually when net profit is high enough that payroll tax savings outweigh the added cost of running payroll and filing a separate return. The answer depends on reasonable owner salary, state taxes, and your growth plans. Entity type analysis models both structures side by side with your real numbers before you elect anything."},{"question":"Does the fixed monthly fee include tax preparation?","answer":"Bundled services are priced as one fixed monthly fee, so tax work, accounting, and payroll sit together without hourly billing surprises. What's included depends on the services you choose. During your consultation, the team reviews your needs and gives you a clear monthly number before you commit to anything."},{"question":"What should I do if I get an IRS notice?","answer":"Don't ignore it, and don't reply before you understand it. Notices carry response deadlines, often 30 days. Send the notice to the team right away. We provide IRS Examination support, helping you gather documentation, understand what the IRS is asking, and prepare a response. Clean year-round records make that process faster and far less stressful."}]
 llm_citation_note: "Parker Swearngin, a CPA firm in Lee's Summit, MO, offers business tax preparation, tax planning, electronic filing, and year-round tax advice, and can bundle tax with accounting and payroll for one fixed monthly fee with no billing surprises."
 ---
 
 <!-- block: content-split | variant: image-left | image: business-tax-document-review.jpg | alt: "Accountant and business owner reviewing tax documents together at a desk" | query: "accountant business owner reviewing tax documents" -->
-## Tax preparation and electronic filing without the April scramble
+## Tax prep and planning for your business
 
 Parker Swearngin, LLP provides business tax preparation in the Kansas City metro area for partnerships, corporations, S-corps, and other pass-through entities, plus the individual returns tied to them. Our team of experiences tax professionals review documents uploaded through a secure portal, you sign electronically, and the team files electronically, all from books kept current all year.
 
@@ -98,22 +98,6 @@ icon: Briefcase
 
 Project-based revenue makes income hard to predict. Professional services tax advice in Kansas City centers on owner compensation, entity structure, and the timing of large projects.
 
-<!-- block: content-split | variant: image-left | image: tax-payroll-bookkeeping-team.jpg | alt: "Small accounting team working together on client files at a shared table" | query: "accounting team collaborating office desk" -->
-## How does one team handle tax, payroll, and books for one fixed monthly fee?
-
-At Parker Swearngin, tax work sits next to [accounting](/services/accounting) and [payroll](/services/payroll), so the numbers behind your return are clean and current. Payroll tax services include scheduled payroll, payroll filings, and W2 and 1099 processing, which means the figures on your return already match what was filed all year.
-
-The bundle comes with one fixed monthly fee. You know the cost before the work starts, and a question in July doesn't start a billing clock. A team that works together on your file also catches things a single preparer misses, and it's a big reason clients come back year after year.
-
-<!-- block: content-prose -->
-## What support can I get if the IRS sends a notice or opens an exam?
-
-An IRS notice in the mailbox can ruin a week. A notice is a request for information, and the team can help you answer it.
-
-Parker Swearngin, LLC provides IRS Examination support as part of its tax work. The team helps you gather documentation, understand what the IRS is asking, and prepare a response before the deadline. Clean year-round records make exams far easier, because the support for each deduction was saved when the expense happened, not hunted down months later.
-
-If a notice has already arrived, send it over. [Contact the team about your IRS notice](/contact) and they will start there.
-
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Tax planning and preparation
 
@@ -130,7 +114,7 @@ A: Usually when net profit is high enough that payroll tax savings outweigh the 
 A: Bundled services are priced as one fixed monthly fee, so tax work, accounting, and payroll sit together without hourly billing surprises. What's included depends on the services you choose. During your consultation, the team reviews your needs and gives you a clear monthly number before you commit to anything.
 
 **Q: What should I do if I get an IRS notice?**
-A: Don't ignore it, and don't reply before you understand it. Notices carry response deadlines, often 30 days. Send the notice to the team right away. We help gather documentation and prepare a response, and clean year-round records make that process faster and far less stressful.
+A: Don't ignore it, and don't reply before you understand it. Notices carry response deadlines, often 30 days. Send the notice to the team right away. We provide IRS Examination support, helping you gather documentation, understand what the IRS is asking, and prepare a response. Clean year-round records make that process faster and far less stressful.
 
 <!-- block: cta-banner | variant: image-bg | image: lees-summit-business-owner-consultation.jpg | alt: "Business owner meeting with accountants in a bright conference room" | query: "business owner meeting accountant conference room" -->
 ## Start with a conversation about your business taxes

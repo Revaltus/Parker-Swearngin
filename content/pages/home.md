@@ -59,20 +59,6 @@ Upload documents digitally, sign and file securely, and reach us all year with q
 
 [Learn more about personal income tax services](/services/personal-tax-prep-planning)
 
-<!-- block: content-split | variant: image-left | image: business-advisory-planning.jpg | alt: "Advisor and business owner reviewing entity structure options on a laptop" | query: "business consultant reviewing plans with client" -->
-## Entity, retirement and system decisions that move your cash and taxes
-
-The return is the last step. The decisions that shape it come earlier, and the firm consults with business owners to advise them through the financial decisions that affect tax responsibility.
-
-- **Entity Type Analysis.** The wrong entity can mean paying more tax than necessary, so we model the options as part of entity structure planning before you commit.
-- **Accounting System Setup.** A clean system from day one keeps your cash position visible and your books easy to maintain.
-- **Retirement Plan Analysis.** The right plan lowers this year's taxable income while you build toward retirement, and a CPA can compare the options with you.
-- **Credit Card Rewards.** Points and cash back are worth real money when you pick cards that fit how the business spends.
-
-The team also handles new company setup and IRS examinations. When things get complicated, the firm stays at your side.
-
-[Explore business tax and advisory](/services/tax) | [Explore accounting system setup](/services/accounting)
-
 <!-- block: industry-cards | variant: 3-col | theme: ink -->
 ## Which industries does Parker Swearngin serve?
 
@@ -111,30 +97,6 @@ Engineers and architects see uneven project revenue and need to track WIP and pr
 icon: Wrench
 
 Subcontractors in drywall, HVAC, concrete and asphalt wait on slow-paying GCs while payroll and 1099 subs still need tracking. One team keeps cash visible and compliance current. [See service-based business support](/industries/service-based-businesses)
-
-<!-- block: checklist-section | variant: with-image | image: client-review-meeting.jpg | alt: "Accounting team and returning client smiling during an annual review meeting" | query: "accounting team client review meeting" -->
-## Why do clients stay with our Parker Swearngin year after year?
-
-Some firms hand you off to a junior after the sales call, or disappear between tax deadlines. Parker Swearngin works the other way, and the client base shows it by returning every year.
-
-- Expertise, experience and a team mentality, so every client gets close analysis from more than one set of eyes
-- Seasoned tax professionals who know your return and your industry
-- Responsiveness, with competent and timely advice when you ask for it
-- One fixed monthly fee for bundled services, with no billing surprises
-- Open communication, so we understand what you need before we recommend anything
-
-<!-- Developer: reserve space here for verified Google reviews, client testimonials or credentials once the client supplies them. Do not publish placeholder ratings. -->
-
-If this is the kind of attention you want, [start a conversation](/contact).
-
-<!-- block: content-prose -->
-## Local to Lee's Summit, serving the KC metro
-
-Parker Swearngin, LLP is one of the leading firms in Lee's Summit, and the esteem the firm has earned in this community matters deeply to the team. The firm is a Lee's Summit Chamber of Commerce member. Whether you need an accountant in Lee's Summit, Missouri or a business accounting firm in the Kansas City metro area, the team is nearby.
-
-Know a colleague who is tired of surprise invoices? Send them our way. Referrals are always welcome.
-
-<!-- Developer: insert embedded map and office address from brand.json here. -->
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Home

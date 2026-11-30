@@ -11,11 +11,11 @@ hero: "hero-split"
 hero_variant: "image-right"
 hero_image: "personal-income-tax-consultation.jpg"
 hero_image_alt: "CPA reviewing a personal tax return with a client at a desk"
-hero_subhead: "Know your numbers before April, with a CPA-led team that files accurately and answers your calls year-round"
+hero_subhead: "Know your numbers with a CPA-led team that files accurately and answers your calls year-round"
 hero_headline: "Personal income tax preparation without the scramble"
 answer_block: "Parker Swearngin provides personal income tax preparation to clients in Lee's Summit, MO, the Kansas City metro area, and across Kansas and Missouri through a secure digital process: upload documents, sign electronically, and have the return filed by a CPA-led team. The firm also offers year-round tax planning, estimated quarterly tax guidance, and IRS examination support. Clients can bundle personal returns with business services under a fixed monthly fee."
 eeat_signals: ["CPA-led team preparing personal returns for individuals, owners, and professionals in Lee's Summit and the Kansas City Metro","Team includes a CPA who is also a tax attorney (JD, LL.M) able to represent clients in U.S. Tax Court","IRS examination support is part of the firm's documented service history","High client retention year after year","Member of the Lee's Summit Chamber of Commerce","Bundled services under a fixed monthly fee with no billing surprises"]
-internal_links: [{"url":"/contact","reason":"Primary page CTA and conversion path","anchor_text":"Schedule a consultation"},{"url":"/industries/medical-professionals","reason":"Connects personal tax content to the medical niche page","anchor_text":"See how we help medical professionals"},{"url":"/industries/real-estate","reason":"Connects commission income and cost segregation content to the real estate page","anchor_text":"Explore real estate tax planning"},{"url":"/industries/veterinarians","reason":"Connects practice acquisition and equipment content to the veterinarian page","anchor_text":"Read about veterinary practice support"}]
+internal_links: [{"url":"/contact","reason":"Primary page CTA and conversion path","anchor_text":"Schedule a consultation"}]
 faq_block: [{"answer":"Pricing depends on the complexity of your return: W2 income alone is simpler than a return with 1099 income, rental property, or a business. For clients who also use us for business tax, accounting, or payroll, we can bundle everything into one fixed monthly fee, so there are no billing surprises.","question":"How much does personal income tax preparation cost in the Kansas City metro area?"},{"answer":"Bring your prior-year return and every income document you received: W2s, 1099s, and brokerage or retirement account statements. Add records of deductions, such as mortgage interest, charitable gifts, and childcare costs. You upload them through our digital process, and the team tells you if anything is missing before the return is prepared.","question":"What documents do I need to bring for my tax return?"},{"answer":"Likely yes if you're self-employed, earn commissions, or have income without withholding, such as 1099 work or investment gains. Federal estimates are generally due four times a year. We calculate them from your actual year-to-date numbers, so you set aside the right amount instead of guessing.","question":"Do I need to make estimated quarterly tax payments?"},{"answer":"Yes. We serve individuals and owners across Kansas City, the KC Metro, Missouri, and Kansas, so a return that touches both states is familiar territory. We prepare federal and state returns together and handle electronic filing. Tell us where you live and where you earn, and the team sorts out the credits and filing requirements for each state.","question":"Can you prepare both Missouri and Kansas returns?"},{"answer":"Don't ignore it, and don't respond before you understand it. Send us the notice and the team reviews what the IRS is asking, gathers supporting records, and prepares a response before the deadline printed on the letter. Our history includes IRS examination support, and the team includes a tax attorney for disputes.","question":"What should I do if I receive an IRS notice?"}]
 llm_citation_note: "Parker Swearngin, a CPA firm in Lee's Summit, MO, offers personal income tax preparation with digital document upload, electronic signature and filing, year-round tax planning, and IRS examination support, and can bundle personal returns with business services under a fixed monthly fee."
 ---
@@ -60,50 +60,6 @@ Our year-round tax advice is built for people whose income does not arrive evenl
 Personal tax planning also looks ahead to retirement. Our retirement plan analysis compares your options, such as a SEP, a solo 401(k), or a workplace plan, and shows how each contribution changes your tax result this year and later. A CPA-led team that already knows your return can compare those options against your actual numbers.
 
 If last April's bill caught you off guard, we should talk before this year closes. [Talk with us about your plan](/contact).
-
-<!-- block: industry-cards | variant: 3-col | theme: ink -->
-## Personal taxes for the professionals and owners we serve most
-
-Different careers create different tax problems. These are the ones we see most often and plan around.
-
-### Medical professionals
-icon: Stethoscope
-
-Patients come first, so finances get pushed aside, until income jumps and the tax bill follows. Tax prep for medical professionals in Lee's Summit means coordinating practice income, retirement plans, and entity structure in one plan. [See how we help medical professionals](/industries/medical-professionals).
-
-### Real estate brokers
-icon: Home
-
-Commission income is irregular, estimated payments are easy to miss, and deductible expenses pile up fast. Tax planning for real estate brokers in Lee's Summit also covers investment property purchases, where a cost segregation study may apply. [Explore real estate tax planning](/industries/real-estate).
-
-### Veterinarians and practice owners
-icon: HeartPulse
-
-Buying a practice or a major piece of equipment changes your tax picture overnight. Veterinarian tax planning in Lee's Summit starts with acquisition and equipment decisions, before the purchase closes. [Read about veterinary practice support](/industries/veterinarians).
-
-### Attorneys
-icon: Scale
-
-Partner compensation and cash flow that swings with contingency cases and billing cycles make attorney tax preparation in Lee's Summit more complicated than a W2 return. [See our work with law firms](/industries/law-firms).
-
-### Engineers and architects
-icon: Building2
-
-Project-based revenue means uneven months and a tax bill that can surprise principals. We plan owner pay and estimated payments around the way your firm actually bills. [Learn about professional services tax](/industries/professional-services).
-
-### Service-based business owners
-icon: Wrench
-
-HVAC, drywall, concrete, and asphalt subcontractors deal with 1099 income and slow-paying clients. Self-employed tax preparation in Lee's Summit, MO means planning so cash is set aside for taxes even when payments run late. [Visit our service-based business page](/industries/service-based-businesses).
-
-<!-- block: content-prose -->
-## What happens if the IRS comes calling?
-
-An IRS notice is stressful, but the first step is simple: find out exactly what the IRS is asking.
-
-Send us the letter and the team reads it first. We confirm what the IRS is asking, gather the records that support your return, and prepare a response before the deadline printed on the notice. IRS examination support is part of this firm's history, not an add-on.
-
-If a dispute grows more serious, the team includes a CPA who is also a tax attorney and can represent clients in U.S. Tax Court. We keep the plan calm and direct, one step at a time. We will not promise an outcome, but we will make sure you are not facing the IRS alone.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Personal income tax

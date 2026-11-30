@@ -118,29 +118,6 @@ Project-based revenue arrives in lumps, but payroll goes out on a steady schedul
 
 [Professional services accounting](/industries/professional-services)
 
-<!-- block: content-split | variant: image-right | image: payroll-books-tax-planning.jpg | alt: "Two accountants comparing payroll reports and ledger entries on a laptop" | query: "accountants comparing payroll reports and ledger" -->
-## How does payroll connect to your books and your tax plan?
-
-A payroll-only vendor sees a pay run. This team sees the pay run, the books it lands in, and the tax return it eventually affects. That is why payroll accounting works better when one group handles all three, and why CPA payroll services from the Parker Swearngin team can include advice a vendor never offers.
-
-Business advisory and consulting sits behind the payroll work. The topics the firm advises on include:
-
-- **Entity Type Analysis:** owner pay and reasonable salary for S-corps and other structures.
-- **Accounting System Setup:** how payroll should post to your ledger from day one.
-- **Retirement Plan Analysis:** employee and owner plan contributions, weighed against your tax situation.
-- **Credit Card Rewards:** how rewards on your business cards fit the way you spend.
-
-Payroll data flows into your [accounting](/services/accounting) and your year-round [tax planning](/services/tax), and that is where the advice comes from.
-
-<!-- block: content-prose -->
-## How does our fixed monthly fee for payroll work?
-
-Payroll vendors and call centers hand you a different voice every time you phone. Here you get a dedicated point of contact who knows your industry and your payroll history, backed by a team that works together.
-
-Payroll is part of the firm's bundled services, billed for a fixed monthly fee, so you know what the bill is before the month starts. No billing surprises.
-
-Clients stay with the firm year after year. That is the best proof we can offer, and it comes from a team that knows your payroll and your business.
-
 <!-- TESTIMONIAL SLOT: Insert a client testimonial about payroll here ONLY if the firm supplies one. Do not publish placeholder or invented quotes. -->
 
 <!-- block: faq-accordion -->

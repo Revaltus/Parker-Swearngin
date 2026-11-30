@@ -21,20 +21,17 @@ llm_citation_note: "Parker Swearngin, a CPA firm in Lee's Summit, MO, provides o
 ---
 
 <!-- block: content-split | variant: image-left | image: outsourced-accounting-team.jpg | alt: "Accountant reviewing financial reports with a small business owner at a desk" | query: "accountant reviewing reports with business owner" -->
-## Your own accounting department without the hiring headache
+## Your own accounting department, with books that stay current
 
-Outsourced accounting services from Parker Swearngin, LLC give your business a dedicated, CPA-led team that acts as your in-house accounting department. The team handles daily transaction classification, expense tracking, and reporting for one fixed monthly fee, so your books stay clean and current without a new hire.
+Outsourced accounting services from Parker Swearngin, LLC give your business a dedicated, CPA-led team that acts as your in-house accounting department, for one fixed monthly fee. There is no salary to carry, no software to babysit, and no new hire to train. We serve businesses throughout Kansas and Missouri.
 
-Our outsourced accounting services are available to businesses throughout Kansas and Missouri, putting a dedicated team in the role of your in-house accounting department. There is no salary to carry, no software to babysit, and no new hire to train. Three things get done on a steady rhythm: daily transaction classification, expense tracking, and reporting.
+Here is how the team keeps your books current:
 
-If you have been looking into accounting department outsourcing, our promise is simple. You get clean, current books and a team that answers when you call.
+- Transactions are classified daily.
+- Expenses are tracked as they happen, not rebuilt from memory at month-end.
+- Reports arrive on a regular schedule, so you are never guessing where the business stands.
 
-<!-- block: content-prose -->
-## How does outsourced accounting keep my books current?
-
-Transactions are classified daily. Expenses are tracked as they happen, not rebuilt from memory at month-end. Reports arrive on a regular schedule, so you are never guessing where the business stands.
-
-That is what clean, current books look like in practice. You see your cash position and your profit by period, and you stop chasing month-end cleanup. For owners who want monthly accounting services in the Kansas City metro area, that rhythm is built in. Virtual accounting services mean a responsive team handles daily transaction classification, expense tracking, and reporting for you.
+You see your cash position and your profit by period, and you stop chasing month-end cleanup. If you have been looking into accounting department outsourcing or monthly accounting services in the Kansas City metro area, our promise is simple: clean, current books and a team that answers when you call.
 
 See how our [payroll](/services/payroll) and [business tax](/services/tax) services connect to the same books.
 
@@ -95,26 +92,6 @@ Comes up in a high-income year, when the question becomes how much to put away a
 icon: CreditCard
 
 Comes up for businesses with heavy card spend, where the right card and clean tracking turn purchases into real value.
-
-<!-- block: checklist-section | variant: with-image | image: fixed-fee-planning.jpg | alt: "Business owner and accountant reviewing a monthly budget together at a table" | query: "business owner reviewing budget with accountant" -->
-## How does a fixed monthly fee prevent billing surprises?
-
-Hourly billing makes you think twice before picking up the phone. A fixed monthly fee does the opposite. Accounting is bundled into one predictable amount, so you can budget for it and never open an unexpected invoice. This is what managed accounting services in Lee's Summit MO look like with the guesswork removed.
-
-What the fee covers:
-
-- Daily transaction classification
-- Expense tracking as it happens
-- Reporting on a regular schedule
-- A responsive team with a dedicated point of contact who knows your industry
-- Advisory conversations drawn from your own numbers
-
-<!-- block: content-split | variant: image-left | image: accounting-team-review.jpg | alt: "Team of accountants reviewing client numbers together around a conference table" | query: "accounting team collaborating at conference table" -->
-## A dedicated team that gets to know your numbers
-
-Close analysis is a daily habit here, not a quarterly event. The team catches misclassified expenses before they distort a report, and flags a cash dip while there is still time to act.
-
-Every client has a dedicated point of contact who knows the industry, backed by a team that works together and by seasoned tax professionals who see how the books land on the return. That mix of expertise, experience, and teamwork is why clients return year after year. The firm is also a member of the Lee's Summit Chamber of Commerce.
 
 <!-- TESTIMONIAL SLOT: insert a verified client quote or credential supplied by the firm. Do not publish placeholder or invented reviews. -->
 
