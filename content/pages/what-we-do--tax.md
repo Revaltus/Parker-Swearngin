@@ -21,7 +21,7 @@ llm_citation_note: "Parker Swearngin, a CPA firm in Lee's Summit, MO, offers bus
 ---
 
 <!-- block: content-split | variant: image-left | image: business-tax-document-review.jpg | alt: "Accountant and business owner reviewing tax documents together at a desk" | query: "accountant business owner reviewing tax documents" -->
-## Business tax preparation and planning
+## Tax prep and planning for your business
 
 Parker Swearngin, LLP provides business tax preparation in the Kansas City metro area for partnerships, corporations, S-corps, and other pass-through entities, plus the individual returns tied to them. Our team of experiences tax professionals review documents uploaded through a secure portal, you sign electronically, and the team files electronically, all from books kept current all year.
 
