@@ -61,50 +61,6 @@ Personal tax planning also looks ahead to retirement. Our retirement plan analys
 
 If last April's bill caught you off guard, we should talk before this year closes. [Talk with us about your plan](/contact).
 
-<!-- block: industry-cards | variant: 3-col | theme: ink -->
-## Personal taxes for the professionals and owners we serve most
-
-Different careers create different tax problems. These are the ones we see most often and plan around.
-
-### Medical professionals
-icon: Stethoscope
-
-Patients come first, so finances get pushed aside, until income jumps and the tax bill follows. Tax prep for medical professionals in Lee's Summit means coordinating practice income, retirement plans, and entity structure in one plan. [See how we help medical professionals](/industries/medical-professionals).
-
-### Real estate brokers
-icon: Home
-
-Commission income is irregular, estimated payments are easy to miss, and deductible expenses pile up fast. Tax planning for real estate brokers in Lee's Summit also covers investment property purchases, where a cost segregation study may apply. [Explore real estate tax planning](/industries/real-estate).
-
-### Veterinarians and practice owners
-icon: HeartPulse
-
-Buying a practice or a major piece of equipment changes your tax picture overnight. Veterinarian tax planning in Lee's Summit starts with acquisition and equipment decisions, before the purchase closes. [Read about veterinary practice support](/industries/veterinarians).
-
-### Attorneys
-icon: Scale
-
-Partner compensation and cash flow that swings with contingency cases and billing cycles make attorney tax preparation in Lee's Summit more complicated than a W2 return. [See our work with law firms](/industries/law-firms).
-
-### Engineers and architects
-icon: Building2
-
-Project-based revenue means uneven months and a tax bill that can surprise principals. We plan owner pay and estimated payments around the way your firm actually bills. [Learn about professional services tax](/industries/professional-services).
-
-### Service-based business owners
-icon: Wrench
-
-HVAC, drywall, concrete, and asphalt subcontractors deal with 1099 income and slow-paying clients. Self-employed tax preparation in Lee's Summit, MO means planning so cash is set aside for taxes even when payments run late. [Visit our service-based business page](/industries/service-based-businesses).
-
-<!-- block: content-prose -->
-## What happens if the IRS comes calling?
-
-An IRS notice is stressful, but the first step is simple: find out exactly what the IRS is asking.
-
-Send us the letter and the team reads it first. We confirm what the IRS is asking, gather the records that support your return, and prepare a response before the deadline printed on the notice. IRS examination support is part of this firm's history, not an add-on.
-
-If a dispute grows more serious, the team includes a CPA who is also a tax attorney and can represent clients in U.S. Tax Court. We keep the plan calm and direct, one step at a time. We will not promise an outcome, but we will make sure you are not facing the IRS alone.
-
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Personal income tax
 
