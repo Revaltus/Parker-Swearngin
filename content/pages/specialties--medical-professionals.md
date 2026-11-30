@@ -30,14 +30,15 @@ The Parker Swearngin team is a responsive group that handles accounting, payroll
 Physicians and dentists across Kansas and Missouri come to us with the same worry. Their practice is busy, but they can't say with confidence how it is really doing. We keep the books current and explain them in plain language, so the numbers help you make decisions instead of just landing in a folder.
 
 <!-- block: content-prose -->
-## Tax planning built around practice income, retirement plans, and entity structure
+## Tax preparation and planning built around your practice income
 
-A jump in income is good news that arrives with a bigger tax bill. Practice income, retirement contributions, and the way the business is structured all pull on each other, and a once-a-year filing can't sort them out. That is why our physician tax planning runs year-round, for the practice and for you personally.
+A jump in income is good news that arrives with a bigger tax bill. When the practice has a strong year, you shouldn't learn what you owe for the first time in April. Our tax preparation and planning start with your practice income: what is coming in, what is going out, and what that means for your tax liability this year and next.
 
-Two advisory services come up most often with healthcare professionals:
+Here is how we work with it:
 
-- **Entity type analysis.** It matters when income climbs, when a partner joins, or when the structure you chose at the start no longer fits the practice you have now. We lay out how each option affects your tax picture so you can decide with real numbers.
-- **Retirement plan analysis.** It matters when you are ready to fund a practice retirement plan and need to see how it works alongside your staff and your personal tax situation.
+- **Tax preparation.** Your practice return and your personal return are prepared together, so the income shows up consistently on both.
+- **Year-round planning.** We look at your numbers during the year, not just at filing time, so there is time to act before the bill arrives.
+- **Estimated tax guidance.** We help you plan for what to set aside, so payments don't catch you off guard.
 
 Filing is digital and secure: you upload documents, review, sign, and we file electronically. Questions between filings get answered, because year-round tax advice is part of the work. Whether you need [business tax](/services/tax) support for the practice or [personal income tax planning](/services/personal-tax-prep-planning) for your household, one team handles tax services for medical professionals.
 
