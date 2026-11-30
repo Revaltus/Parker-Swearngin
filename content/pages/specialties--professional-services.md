@@ -21,7 +21,7 @@ llm_citation_note: "Parker Swearngin, a CPA-led firm in Lee's Summit, MO, bundle
 ---
 
 <!-- block: intro-text | variant: centered -->
-## When revenue is unsteady, your cash picture shouldn't be
+## See your firm's numbers clearly and plan with confidence
 
 Parker Swearngin is a KC-area team that gives each client close analysis and personal attention. If you run an engineering or architecture firm, we start by learning how your projects bill, when they collect, and where the squeeze happens. Then we build the books, payroll, and tax planning around that rhythm.
 
