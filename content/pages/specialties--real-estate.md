@@ -43,17 +43,6 @@ This is independent contractor tax planning for real estate, built on self-emplo
 
 Deductions get the same attention. Real estate agent tax deductions are easy to miss: mileage, marketing, MLS and licensing fees, and client gifts, which carry their own IRS limits. We help you set up a simple way to capture them as they happen, so they show up on your return instead of getting lost.
 
-<!-- block: content-split | variant: image-left | image: investment-property-cost-segregation.jpg | alt: "Commercial and residential rental buildings on a street in a Midwestern city" | query: "commercial rental property building exterior" -->
-## What is a cost segregation study for an investment property?
-
-Buy a rental, an office, or a commercial building, and the tax code normally has you deduct its cost slowly, over decades. A cost segregation study speeds that up. It breaks the property into components, such as certain flooring, fixtures, and site improvements, that qualify for much shorter depreciation lives. More of the deduction lands in the early years, which lowers your current taxes and keeps cash in your hands.
-
-This matters most when your business is growing. Brokers who buy investment property, move into an office they own, or add rental holdings alongside their brokerage are the ones who tend to benefit. Results depend on the property and your overall tax picture, and we never promise a specific savings number. What we can do is tell you honestly whether a study is worth the cost.
-
-Call us before closing or right after it. Timing affects how the deduction fits into your year, and it is far easier to plan than to repair. Because the firm handles your year-round tax planning and your tax preparation, the study feeds directly into your return and your quarterly estimates.
-
-Ready to find out if it fits? [Schedule a real estate tax strategy consultation](/contact) and bring the purchase details.
-
 <!-- block: feature-grid | variant: 3-col -->
 ## Advice on entity structure, retirement, and the way you run the business
 
