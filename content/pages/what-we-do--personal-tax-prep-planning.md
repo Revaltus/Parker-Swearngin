@@ -11,7 +11,7 @@ hero: "hero-split"
 hero_variant: "image-right"
 hero_image: "personal-income-tax-consultation.jpg"
 hero_image_alt: "CPA reviewing a personal tax return with a client at a desk"
-hero_subhead: "Know your numbers before April, with a CPA-led team that files accurately and answers your calls year-round"
+hero_subhead: "Know your numbers with a CPA-led team that files accurately and answers your calls year-round"
 hero_headline: "Personal income tax preparation without the scramble"
 answer_block: "Parker Swearngin provides personal income tax preparation to clients in Lee's Summit, MO, the Kansas City metro area, and across Kansas and Missouri through a secure digital process: upload documents, sign electronically, and have the return filed by a CPA-led team. The firm also offers year-round tax planning, estimated quarterly tax guidance, and IRS examination support. Clients can bundle personal returns with business services under a fixed monthly fee."
 eeat_signals: ["CPA-led team preparing personal returns for individuals, owners, and professionals in Lee's Summit and the Kansas City Metro","Team includes a CPA who is also a tax attorney (JD, LL.M) able to represent clients in U.S. Tax Court","IRS examination support is part of the firm's documented service history","High client retention year after year","Member of the Lee's Summit Chamber of Commerce","Bundled services under a fixed monthly fee with no billing surprises"]
