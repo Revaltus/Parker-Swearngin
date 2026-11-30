@@ -23,11 +23,9 @@ llm_citation_note: "Parker Swearngin, a CPA-led firm in Lee's Summit, MO, bundle
 <!-- block: content-split | variant: image-left | image: vet-practice-owner-finances.jpg | alt: "Veterinarian in scrubs reviewing clinic financial reports at a desk" | query: "veterinarian reviewing clinic paperwork office" -->
 ## Payroll, equipment, and cash decisions shouldn't compete with your appointments
 
-Veterinary practice accounting in the Kansas City metro area from Parker Swearngin, LLC is a service that handles a clinic's books, payroll, and taxes together for one fixed monthly fee. It is built for veterinarians and practice owners across Kansas and Missourie who want current numbers and no billing surprises, without giving up time with patients.
+Veterinary practice accounting in the Kansas City metro area from Parker Swearngin, LLC is a service that handles a clinic's books, payroll, and taxes together for one fixed monthly fee. It is built for veterinarians and practice owners across Kansas and Missouri who want current numbers and no billing surprises, without giving up time with patients.
 
 You went to vet school to treat animals, not to reconcile a payroll register at 9 p.m. Yet between technicians, front desk staff, and associate DVMs, payroll is usually the biggest line on your P&L. Add a new digital radiography unit or a building purchase, and one quarter can swing both your cash and your tax bill.
-
-Veterinary practice accounting works best when it is built around that reality. We handle your books, payroll, and taxes together, so the numbers are current when you need to make a call, not weeks afterward. You stay with your patients, and the team reaches out when something needs your attention.
 
 <!-- block: content-split | variant: image-right | image: clinic-bookkeeping-payroll.jpg | alt: "Accountant and clinic manager reviewing payroll reports on a laptop together" | query: "accountant reviewing payroll with clinic manager" -->
 ## Who handles bookkeeping and payroll for a veterinary clinic?
