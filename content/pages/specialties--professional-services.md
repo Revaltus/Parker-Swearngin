@@ -23,9 +23,7 @@ llm_citation_note: "Parker Swearngin, a CPA-led firm in Lee's Summit, MO, bundle
 <!-- block: intro-text | variant: centered -->
 ## When revenue is unsteady, your cash picture shouldn't be
 
-A principal at an engineering or architecture firm usually knows exactly how busy the studio is. What's harder to see is cash. Revenue arrives in milestones, and a big project means payroll and subconsultant costs go out months before the invoice is paid. A strong quarter on paper can still leave the operating account thin.
-
-That pattern is normal for project-based firms, and it's manageable once someone watches it weekly instead of at year-end. Parker Swearngin is a dedicated KC-area team that gives each client close analysis and personal attention. If you're searching for an accountant for professional services firms, we start by learning how your projects bill, when they collect, and where the squeeze happens. Then we build the books, payroll, and tax planning around that rhythm.
+Parker Swearngin is a dedicated KC-area team that gives each client close analysis and personal attention. If you're searching for an accountant for professional services firms, we start by learning how your projects bill, when they collect, and where the squeeze happens. Then we build the books, payroll, and tax planning around that rhythm.
 
 <!-- block: content-split | variant: image-right | image: project-profitability-review.jpg | alt: "Accountant and engineer reviewing project profitability reports on a laptop in an office" | query: "accountant reviewing project financial reports" -->
 ## See WIP and project profitability before the project closes
