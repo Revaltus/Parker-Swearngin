@@ -35,7 +35,7 @@ Our [accounting service](/services/accounting) classifies transactions daily and
 You get a short monthly picture: which projects earn their keep, what's billed versus unbilled, and whether cash will cover the next two payrolls.
 
 <!-- block: checklist-section | variant: standalone -->
-## Payroll and tax planning under one roof
+## Payroll and tax planning
 
 - Scheduled payrolls processed on time, with employee setup and salary changes handled
 - Payroll filings, [W2 and 1099 processing](/services/payroll), and time tracking so hours land on the right projects
