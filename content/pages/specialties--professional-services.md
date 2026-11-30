@@ -28,9 +28,7 @@ Parker Swearngin is a KC-area team that gives each client close analysis and per
 <!-- block: content-split | variant: image-right | image: project-profitability-review.jpg | alt: "Accountant and engineer reviewing project profitability reports on a laptop in an office" | query: "accountant reviewing project financial reports" -->
 ## See WIP and project profitability before the project closes
 
-Firm-wide totals tell you the firm is profitable. They don't tell you whether the water study made money or the tenant build-out quietly ate its budget.
-
-Our [accounting service](/services/accounting) classifies transactions daily and reports on a schedule you can plan around. Labor, subconsultant costs, reimbursables, and billings land on the right project, so you can spot an overrun while there's still time to talk to the client.
+Firm-wide totals tell you the firm is profitable. Our [accounting service](/services/accounting) classifies transactions daily and reports on a schedule you can plan around. Labor, subconsultant costs, reimbursables, and billings land on the right project, so you can spot an overrun while there's still time to talk to the client.
 
 You get a short monthly picture: which projects earn their keep, what's billed versus unbilled, and whether cash will cover the next two payrolls.
 
