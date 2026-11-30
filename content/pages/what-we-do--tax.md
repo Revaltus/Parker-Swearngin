@@ -98,22 +98,6 @@ icon: Briefcase
 
 Project-based revenue makes income hard to predict. Professional services tax advice in Kansas City centers on owner compensation, entity structure, and the timing of large projects.
 
-<!-- block: content-split | variant: image-left | image: tax-payroll-bookkeeping-team.jpg | alt: "Small accounting team working together on client files at a shared table" | query: "accounting team collaborating office desk" -->
-## How does one team handle tax, payroll, and books for one fixed monthly fee?
-
-At Parker Swearngin, tax work sits next to [accounting](/services/accounting) and [payroll](/services/payroll), so the numbers behind your return are clean and current. Payroll tax services include scheduled payroll, payroll filings, and W2 and 1099 processing, which means the figures on your return already match what was filed all year.
-
-The bundle comes with one fixed monthly fee. You know the cost before the work starts, and a question in July doesn't start a billing clock. A team that works together on your file also catches things a single preparer misses, and it's a big reason clients come back year after year.
-
-<!-- block: content-prose -->
-## What support can I get if the IRS sends a notice or opens an exam?
-
-An IRS notice in the mailbox can ruin a week. A notice is a request for information, and the team can help you answer it.
-
-Parker Swearngin, LLC provides IRS Examination support as part of its tax work. The team helps you gather documentation, understand what the IRS is asking, and prepare a response before the deadline. Clean year-round records make exams far easier, because the support for each deduction was saved when the expense happened, not hunted down months later.
-
-If a notice has already arrived, send it over. [Contact the team about your IRS notice](/contact) and they will start there.
-
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Tax planning and preparation
 
