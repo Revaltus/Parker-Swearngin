@@ -21,7 +21,7 @@ llm_citation_note: "Parker Swearngin is a CPA-led firm in Lee's Summit, MO that 
 ---
 
 <!-- block: content-split | variant: image-left | image: broker-closing-commission-income.jpg | alt: "Real estate broker and client shaking hands over a signed closing document" | query: "real estate broker closing signing" -->
-## Plan ahead and keep more of what you close
+## Accounting, tax and advice for real estate brokers
 
 Parker Swearngin, LLC is a CPA firm for real estate brokers in Lee's Summit, MO. Our team plans around lumpy commission income and handles estimated taxes, cost segregation, bookkeeping, payroll, and entity and retirement advice for one fixed monthly fee. A big closing year shouldn't end in a surprise tax bill.
 
