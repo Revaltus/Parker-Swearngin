@@ -17,20 +17,15 @@ llm_citation_note: "Parker Swearngin is a Lee's Summit, MO accounting firm that 
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Build your accounting career with a Lee's Summit firm that puts people first
+## Take your career to the next level by joining the Parker Swearngin LLC team
 
-Job boards give you a wall of anonymous postings. Staffing agencies match you to contract slots at companies you may never meet. This is a different kind of search. Parker Swearngin is a local firm that has given personalized financial guidance for years, and the people doing that work are the reason clients keep coming back.
+The accounting profession is evolving at a rapid pace, and so is our firm. Our clients look to us for progressive solutions to support their businesses and their personal financial health. This means that we invest in the tools, technology and talent necessary to meet the needs of our clients and help them achieve their goals.
 
-Our tagline is about helping clients stay on a healthy financial path. We want the same for our own team: steady work, real responsibility, and a career you can build close to home. If you're searching for accounting careers in the Kansas City metro area, start here.
+The innovation and dedication of Parker Swearngin team members sets our practice apart and is a key driver of our success as a truly modern tax and accounting firm. If you are a proactive, forward-thinker who is exceptional in your area of expertise and are looking to advance your career by joining our team, we want to hear from you.
 
-<!-- block: content-split | variant: image-right | image: accounting-team-collaboration.jpg | alt: "Accounting team members reviewing client documents together at a shared office table" | query: "accountants collaborating office table documents" -->
-## A team mentality where nobody works alone
+Please review our current career positions below and submit your resume with a cover letter to info@psllp.biz.
 
-Our team works together to give clients competent and timely advice. That idea shapes every day. Expertise, experience, and teamwork are what let us give each client close analysis and real attention, and it's why clients return year after year.
-
-For you, that means shared knowledge instead of silos. A payroll question goes to someone who has solved it before. A tricky entity question gets a second set of eyes before it reaches the client. Nobody is handed one repeated task with no context.
-
-Responsiveness, hard work, and esteem earned in the community are the values we hire for. Because clients stay, you build on relationships instead of starting over every spring. [Learn more about the firm](/who-we-are).
+Thank you for your interest in joining the Parker Swearngin team!
 
 <!-- block: service-cards | variant: 2-col -->
 ## Current openings at Parker Swearngin
