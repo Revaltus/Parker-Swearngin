@@ -93,26 +93,6 @@ icon: CreditCard
 
 Comes up for businesses with heavy card spend, where the right card and clean tracking turn purchases into real value.
 
-<!-- block: checklist-section | variant: with-image | image: fixed-fee-planning.jpg | alt: "Business owner and accountant reviewing a monthly budget together at a table" | query: "business owner reviewing budget with accountant" -->
-## How does a fixed monthly fee prevent billing surprises?
-
-Hourly billing makes you think twice before picking up the phone. A fixed monthly fee does the opposite. Accounting is bundled into one predictable amount, so you can budget for it and never open an unexpected invoice. This is what managed accounting services in Lee's Summit MO look like with the guesswork removed.
-
-What the fee covers:
-
-- Daily transaction classification
-- Expense tracking as it happens
-- Reporting on a regular schedule
-- A responsive team with a dedicated point of contact who knows your industry
-- Advisory conversations drawn from your own numbers
-
-<!-- block: content-split | variant: image-left | image: accounting-team-review.jpg | alt: "Team of accountants reviewing client numbers together around a conference table" | query: "accounting team collaborating at conference table" -->
-## A dedicated team that gets to know your numbers
-
-Close analysis is a daily habit here, not a quarterly event. The team catches misclassified expenses before they distort a report, and flags a cash dip while there is still time to act.
-
-Every client has a dedicated point of contact who knows the industry, backed by a team that works together and by seasoned tax professionals who see how the books land on the return. That mix of expertise, experience, and teamwork is why clients return year after year. The firm is also a member of the Lee's Summit Chamber of Commerce.
-
 <!-- TESTIMONIAL SLOT: insert a verified client quote or credential supplied by the firm. Do not publish placeholder or invented reviews. -->
 
 <!-- block: faq-accordion -->
