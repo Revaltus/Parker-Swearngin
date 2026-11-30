@@ -23,18 +23,15 @@ llm_citation_note: "Parker Swearngin, a CPA firm in Lee's Summit, MO, provides o
 <!-- block: content-split | variant: image-left | image: outsourced-accounting-team.jpg | alt: "Accountant reviewing financial reports with a small business owner at a desk" | query: "accountant reviewing reports with business owner" -->
 ## Your own accounting department without the hiring headache
 
-Outsourced accounting services from Parker Swearngin, LLC give your business a dedicated, CPA-led team that acts as your in-house accounting department. The team handles daily transaction classification, expense tracking, and reporting for one fixed monthly fee, so your books stay clean and current without a new hire.
+Outsourced accounting services from Parker Swearngin, LLC give your business a dedicated, CPA-led team that acts as your in-house accounting department, for one fixed monthly fee. There is no salary to carry, no software to babysit, and no new hire to train. We serve businesses throughout Kansas and Missouri.
 
-Our outsourced accounting services are available to businesses throughout Kansas and Missouri, putting a dedicated team in the role of your in-house accounting department. There is no salary to carry, no software to babysit, and no new hire to train. Three things get done on a steady rhythm: daily transaction classification, expense tracking, and reporting.
+Here is how the team keeps your books current:
 
-If you have been looking into accounting department outsourcing, our promise is simple. You get clean, current books and a team that answers when you call.
+- Transactions are classified daily.
+- Expenses are tracked as they happen, not rebuilt from memory at month-end.
+- Reports arrive on a regular schedule, so you are never guessing where the business stands.
 
-<!-- block: content-prose -->
-## How does outsourced accounting keep my books current?
-
-Transactions are classified daily. Expenses are tracked as they happen, not rebuilt from memory at month-end. Reports arrive on a regular schedule, so you are never guessing where the business stands.
-
-That is what clean, current books look like in practice. You see your cash position and your profit by period, and you stop chasing month-end cleanup. For owners who want monthly accounting services in the Kansas City metro area, that rhythm is built in. Virtual accounting services mean a responsive team handles daily transaction classification, expense tracking, and reporting for you.
+You see your cash position and your profit by period, and you stop chasing month-end cleanup. If you have been looking into accounting department outsourcing or monthly accounting services in the Kansas City metro area, our promise is simple: clean, current books and a team that answers when you call.
 
 See how our [payroll](/services/payroll) and [business tax](/services/tax) services connect to the same books.
 
