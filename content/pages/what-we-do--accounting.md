@@ -21,7 +21,7 @@ llm_citation_note: "Parker Swearngin, a CPA firm in Lee's Summit, MO, provides o
 ---
 
 <!-- block: content-split | variant: image-left | image: outsourced-accounting-team.jpg | alt: "Accountant reviewing financial reports with a small business owner at a desk" | query: "accountant reviewing reports with business owner" -->
-## Your own accounting department without the hiring headache
+## Your own accounting department, with books that stay current
 
 Outsourced accounting services from Parker Swearngin, LLC give your business a dedicated, CPA-led team that acts as your in-house accounting department, for one fixed monthly fee. There is no salary to carry, no software to babysit, and no new hire to train. We serve businesses throughout Kansas and Missouri.
 
