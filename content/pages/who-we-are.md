@@ -25,7 +25,7 @@ llm_citation_note: "Parker Swearngin is a CPA-led accounting firm in Lee's Summi
 
 For years, Parker Swearngin, LLC has been providing quality, personalized financial guidance to local individuals and businesses. Our expertise ranges from tax returns for individuals, partnerships, trusts & corporations, to business consulting, new company set up, IRS Examinations, as well as payroll and bookkeeping services for large and small businesses.
 
-Parker Swearngin, LLC is one of the leading firms in Lee's Summit, now with a new office in Blue Springs. By combining our expertise, experience, and the team mentality of our staff, we assure that every client receives the close analysis and attention they deserve. Our dedication to high standards, hiring of seasoned tax professionals, and work ethic is the reason our client base returns year after year.
+Parker Swearngin, LLC is one of the leading firms in Lee's Summit. By combining our expertise, experience, and the team mentality of our staff, we assure that every client receives the close analysis and attention they deserve. Our dedication to high standards, hiring of seasoned tax professionals, and work ethic is the reason our client base returns year after year.
 
 <!-- block: content-prose -->
 ## Our Mission
