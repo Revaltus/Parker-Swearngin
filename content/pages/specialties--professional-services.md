@@ -81,17 +81,6 @@ Matches business cards to your project, travel, and software spending, so reward
 
 Advising a law firm or a veterinary practice instead? See our [law firm accounting](/industries/law-firms) and [veterinarian accounting](/industries/veterinarians) pages.
 
-<!-- block: checklist-section | variant: with-image | image: fixed-fee-team-meeting.jpg | alt: "Accounting team and firm principals meeting around a conference table with documents" | query: "professional team meeting conference table" -->
-## One team and one fixed monthly fee, with no billing surprises
-
-Hourly billing has a way of spiking in the same weeks your project load does. Parker Swearngin bundles accounting, payroll, and business tax into one fixed monthly fee, so a heavy project season doesn't come with a heavy invoice from your accountant.
-
-- Daily transaction classification, expense tracking, and project reporting
-- Scheduled payroll, filings, and W2 and 1099 processing
-- Business tax preparation, electronic filing, and year-round planning
-- Seasoned tax professionals who know your file
-- One team working together on your numbers, not a handoff between desks
-
 <!-- PLACEHOLDER: Add verified client reviews, Lee's Summit Chamber of Commerce membership details, or other confirmed credentials here. Do not publish until verified. -->
 
 <!-- block: faq-accordion -->
