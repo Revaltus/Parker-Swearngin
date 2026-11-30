@@ -85,15 +85,6 @@ icon: PiggyBank
 
 We compare retirement plan options for you and your employees, then show how each affects your taxes and cash flow.
 
-<!-- block: content-split | variant: image-right | image: accounting-team-meeting.jpg | alt: "Accounting team meeting around a table to review a client's books" | query: "accounting team meeting conference table" -->
-## One team and one fixed monthly fee
-
-Most subcontractors end up juggling a bookkeeper, a payroll vendor and a tax preparer. None of them see the whole picture, and each sends its own bill.
-
-At Parker Swearngin, accounting, payroll and tax are bundled into one fixed monthly fee. You know the cost before the work happens, so there are no billing surprises when a question comes up in March. The same team sees your books, your payroll and your tax position, and that's where close analysis comes from.
-
-Experienced tax professionals work together on every client, which is a big reason clients return year after year. When you call, someone who knows your business picks up.
-
 <!-- client quote or credential slot: insert verified client testimonial or Lee's Summit Chamber of Commerce membership detail here if supplied -->
 
 <!-- block: faq-accordion -->
