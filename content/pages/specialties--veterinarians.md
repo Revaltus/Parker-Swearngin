@@ -40,17 +40,6 @@ Because one team sees both, a raise shows up in your reports right away, and a s
 
 [Ask about outsourced accounting for your clinic](/contact)
 
-<!-- block: content-prose -->
-## How do equipment and building purchases affect your veterinary practice's taxes?
-
-Veterinary medicine is capital heavy. Ultrasound, digital imaging, surgical equipment, kennels, and the building itself all carry big price tags, and how you buy them matters as much as what you buy.
-
-Depreciation lets you deduct the cost of equipment over time, and in some cases on a faster schedule. If you own or buy your building, a cost segregation study can separate parts of the property, such as flooring, cabinetry, and certain electrical and plumbing systems, from the structure so they depreciate on a shorter schedule. The result can be a meaningfully lower tax bill in the early years.
-
-The catch is timing. The best tax planning for a veterinary practice happens before the purchase, not after the invoice is paid. That is why business tax planning at Parker Swearngin runs year-round, and why our vet practice tax preparation includes electronic filing and ongoing advice, not just a return in April.
-
-If a big purchase is on your horizon, [talk with us before you sign](/contact).
-
 <!-- block: feature-grid | variant: 3-col -->
 ## Opening, buying, or buying into a practice with the right advice from day one
 
@@ -75,17 +64,6 @@ Veterinary business retirement planning means choosing a plan that fits your inc
 icon: CreditCard
 
 A clinic spends heavily on supplies, equipment, and services. A clear rewards strategy for practice spending makes sure the rewards on those routine purchases work for the clinic.
-
-<!-- block: content-split | variant: image-left | image: vet-cpa-team-consultation.jpg | alt: "CPA team member meeting with veterinary practice owner in a bright office" | query: "CPA meeting with small business owner office" -->
-## How does a fixed monthly fee work for veterinary practice accounting in Lee's Summit?
-
-A generalist accountant sees a vet clinic as one more small business. Then a question comes up about depreciating a surgical suite or structuring an associate buy-in, and the answer arrives three weeks late or not at all.
-
-Parker Swearngin, LLC is a team of experienced tax professionals who work together, so your file gets close analysis from more than one set of eyes. You get a dedicated point of contact who understands how veterinary practices run and who calls you back. Clients return year after year, which says more than any promise we could make.
-
-Accounting, payroll, and business tax come bundled at one fixed monthly fee. There is no clock running when you call with a question and no surprise invoice after a busy quarter. Your [personal income tax](/services/personal-tax-prep-planning) support is part of the same relationship, so the clinic and the household are planned together. This is the kind of veterinary business CPA service you can expect from us.
-
-\[Placeholder: veterinary client testimonial to be supplied by the client before publishing.\]
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Veterinary practice accounting
