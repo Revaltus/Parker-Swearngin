@@ -23,7 +23,7 @@ The accounting profession is evolving at a rapid pace, and so is our firm. Our c
 
 The innovation and dedication of Parker Swearngin team members sets our practice apart and is a key driver of our success as a truly modern tax and accounting firm. If you are a proactive, forward-thinker who is exceptional in your area of expertise and are looking to advance your career by joining our team, we want to hear from you.
 
-Please review our current career positions below and submit your resume with a cover letter to info@psllp.biz.
+Please review our current career positions below and submit your resume with a cover letter through our [contact page](/contact).
 
 Thank you for your interest in joining the Parker Swearngin team!
 
