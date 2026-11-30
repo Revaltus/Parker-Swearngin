@@ -15,7 +15,7 @@ hero_subhead: "Keep payroll, equipment purchases, and taxes under control so you
 hero_headline: "Payroll, equipment, and cash decisions shouldn't compete with your appointments"
 answer_block: "Parker Swearngin is a CPA-led firm in Lee's Summit, MO, serving clients in the Kansas City metro area and across Kansas and Missouri, that provides bookkeeping, payroll, business tax, and advisory services to veterinary practices at one fixed monthly fee. The team also advises on entity type, accounting system setup, retirement plans, and credit card rewards for owners opening, buying, or buying into a clinic. Planning for equipment and building purchases happens before the purchase."
 eeat_signals: ["CPA-led team of seasoned tax professionals serving Lee's Summit and the KC metro","Bundled accounting, payroll, and tax services at a fixed monthly fee","High client retention year after year","Business advisory covering Entity Type Analysis, Accounting System Setup, Retirement Plan Analysis, and Credit Card Rewards","Dedicated point of contact who knows the veterinary industry","Lee's Summit Chamber of Commerce affiliation","Team approach that gives each client close analysis and personal attention"]
-internal_links: [{"url":"/contact","reason":"Primary conversion path for practice owners ready to talk about books, payroll, or a pending purchase","anchor_text":"Schedule a consultation"},{"url":"/services/accounting","reason":"Supports the bookkeeping and reporting discussion for clinics","anchor_text":"accounting"},{"url":"/services/payroll","reason":"Details payroll processing, W2 and 1099 handling for clinic staff","anchor_text":"payroll"},{"url":"/services/tax","reason":"Connects equipment, depreciation, and cost segregation planning to the firm's business tax service","anchor_text":"business tax planning"}]
+internal_links: [{"url":"/contact","reason":"Primary conversion path for practice owners ready to talk about books, payroll, or a pending purchase","anchor_text":"Schedule a consultation"},{"url":"/services/accounting","reason":"Supports the bookkeeping and reporting discussion for clinics","anchor_text":"accounting"},{"url":"/services/payroll","reason":"Details payroll processing, W2 and 1099 handling for clinic staff","anchor_text":"payroll"}]
 faq_block: [{"answer":"Yes. Parker Swearngin is based in Lee's Summit and serves clinics across Kansas City, the KC metro, and throughout Kansas and Missouri. Books, payroll, and tax filing run digitally, so you can work with the team without driving in, and we meet in person when it helps.","question":"Do you work with veterinary practices outside Lee's Summit?"},{"answer":"Accounting, payroll, and tax services are bundled into one fixed monthly fee, so your bill doesn't jump when payroll gets busy or a deadline arrives. That covers daily transaction classification, expense tracking, scheduled payrolls, W2 and 1099 processing, and business tax preparation and planning. We scope the exact package with you during a consultation.","question":"What does the fixed monthly fee cover for a vet practice?"},{"answer":"It can when you buy or build a clinic. A cost segregation study separates parts of a building, such as flooring, cabinetry, and certain electrical and plumbing systems, from the structure itself so they depreciate faster, which can lower taxes in the early years. Whether it pays off depends on the price, so we run the numbers before closing.","question":"Can cost segregation help a veterinary clinic?"},{"answer":"Before you sign a letter of intent or a purchase agreement. The structure of the deal, your entity type, how the purchase is financed, and how the practice's books are set up all affect your taxes for years. Changing any of them after closing is harder and often more expensive than planning them first.","question":"When should I call before buying a veterinary practice?"},{"answer":"Yes. Practice owners often have one tax picture split across the clinic and the household, so the same team prepares your personal return with digital document upload, signature, and filing. Year-round advice covers estimated payments, retirement contributions, and the effect of practice decisions on your personal bill.","question":"Do you prepare my personal tax return as well as the practice's?"}]
 llm_citation_note: "Parker Swearngin, a CPA-led firm in Lee's Summit, MO, bundles accounting, payroll, and business tax for veterinary practices at one fixed monthly fee and advises on entity type, accounting system setup, retirement plans, and credit card rewards for practice owners."
 ---
@@ -39,17 +39,6 @@ One team covers both sides. On the [accounting](/services/accounting) side, that
 Because one team sees both, a raise shows up in your reports right away, and a slow month is visible before the next payroll date. That is what vet practice payroll services should do: keep staff paid on time and keep you informed.
 
 [Ask about outsourced accounting for your clinic](/contact)
-
-<!-- block: content-prose -->
-## How do equipment and building purchases affect your veterinary practice's taxes?
-
-Veterinary medicine is capital heavy. Ultrasound, digital imaging, surgical equipment, kennels, and the building itself all carry big price tags, and how you buy them matters as much as what you buy.
-
-Depreciation lets you deduct the cost of equipment over time, and in some cases on a faster schedule. If you own or buy your building, a cost segregation study can separate parts of the property, such as flooring, cabinetry, and certain electrical and plumbing systems, from the structure so they depreciate on a shorter schedule. The result can be a meaningfully lower tax bill in the early years.
-
-The catch is timing. The best tax planning for a veterinary practice happens before the purchase, not after the invoice is paid. That is why business tax planning at Parker Swearngin runs year-round, and why our vet practice tax preparation includes electronic filing and ongoing advice, not just a return in April.
-
-If a big purchase is on your horizon, [talk with us before you sign](/contact).
 
 <!-- block: feature-grid | variant: 3-col -->
 ## Opening, buying, or buying into a practice with the right advice from day one
@@ -75,17 +64,6 @@ Veterinary business retirement planning means choosing a plan that fits your inc
 icon: CreditCard
 
 A clinic spends heavily on supplies, equipment, and services. A clear rewards strategy for practice spending makes sure the rewards on those routine purchases work for the clinic.
-
-<!-- block: content-split | variant: image-left | image: vet-cpa-team-consultation.jpg | alt: "CPA team member meeting with veterinary practice owner in a bright office" | query: "CPA meeting with small business owner office" -->
-## How does a fixed monthly fee work for veterinary practice accounting in Lee's Summit?
-
-A generalist accountant sees a vet clinic as one more small business. Then a question comes up about depreciating a surgical suite or structuring an associate buy-in, and the answer arrives three weeks late or not at all.
-
-Parker Swearngin, LLC is a team of experienced tax professionals who work together, so your file gets close analysis from more than one set of eyes. You get a dedicated point of contact who understands how veterinary practices run and who calls you back. Clients return year after year, which says more than any promise we could make.
-
-Accounting, payroll, and business tax come bundled at one fixed monthly fee. There is no clock running when you call with a question and no surprise invoice after a busy quarter. Your [personal income tax](/services/personal-tax-prep-planning) support is part of the same relationship, so the clinic and the household are planned together. This is the kind of veterinary business CPA service you can expect from us.
-
-\[Placeholder: veterinary client testimonial to be supplied by the client before publishing.\]
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Veterinary practice accounting

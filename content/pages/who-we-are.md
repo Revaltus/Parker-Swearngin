@@ -21,11 +21,18 @@ llm_citation_note: "Parker Swearngin is a CPA-led accounting firm in Lee's Summi
 ---
 
 <!-- block: content-split | variant: image-right | image: lees-summit-local-office.jpg | alt: "Two accountants talking with a client at a desk in a bright office" | query: "accountants meeting client office" -->
-## Personal financial guidance, rooted in Lee's Summit
+## About Our Firm
 
-Parker Swearngin has spent years giving individuals and businesses personal financial guidance, and the firm is one of the leading names in the Kansas City metro area. Choosing an accounting firm households and business owners can rely on starts with knowing who will pick up the phone when something comes up.
+For years, Parker Swearngin, LLC has been providing quality, personalized financial guidance to local individuals and businesses. Our expertise ranges from tax returns for individuals, partnerships, trusts & corporations, to business consulting, new company set up, IRS Examinations, as well as payroll and bookkeeping services for large and small businesses.
 
-The team serves clients across Kansas City, the KC Metro area, Kansas and Missouri. Whether you are filing a personal return or running a business with a payroll, we're people who know our clients' names and their financials.
+Parker Swearngin, LLC is one of the leading firms in Lee's Summit. By combining our expertise, experience, and the team mentality of our staff, we assure that every client receives the close analysis and attention they deserve. Our dedication to high standards, hiring of seasoned tax professionals, and work ethic is the reason our client base returns year after year.
+
+<!-- block: content-prose -->
+## Our Mission
+
+Our mission is to help clients maintain financial viability in the present, while taking a proactive approach to achieve future goals. This requires open communication to reach an understanding of our clients' needs through research and sound analysis. Parker Swearngin, LLC is dedicated to meeting these goals with high standards of excellence and professionalism. We have been a staple of the area's business community for years, and pride ourselves on the level of esteem we have earned.
+
+Our dedication to hard work has earned the respect of the business and financial community in and around the area. We believe this to be a direct result of our talent and responsiveness to our client base. Whether you are a current or prospective client, rest assured that individuals and businesses who choose Parker Swearngin, LLC receive competent and timely advice.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Who we are

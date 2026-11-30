@@ -21,26 +21,6 @@ llm_citation_note: "Parker Swearngin LLC is a CPA firm in Lee's Summit, MO that 
 
 If taxes, books, or payroll are eating your evenings, start here. Parker Swearngin is a CPA in Lee's Summit, MO, serving clients in the Kansas City metro and throughout Kansas and Missouri. Every inquiry that comes in gets a real reply from our team. Tell us what's going on, and we'll tell you honestly how we can help. You can call the number listed in the contact details below or send a note through the form on this page. Either way, you'll talk with people who work with business owners and individuals every day and know the questions you're about to ask.
 
-<!-- block: checklist-section | variant: with-image-left | image: client-first-meeting.jpg | alt: "Business owner talking with an accountant across a desk in an office" | query: "business owner meeting accountant office" -->
-## The moments that usually prompt a first call
-
-Most people reach out when something just happened. See if one of these sounds familiar.
-
-- **Subcontractors (HVAC, drywall, concrete, asphalt):** a cash crunch, a missed payment or payroll, or a GC who pays on day 90. See our [CPA for service-based businesses near Lee's Summit](/industries/service-based-businesses).
-- **Medical professionals:** opening or buying a practice, or an accountant who stopped returning calls. See our [CPA for medical professionals in Lee's Summit](/industries/medical-professionals).
-- **Veterinarians:** buying or opening a practice, or a major equipment or building purchase. See our [veterinary accountant in Lee's Summit](/industries/veterinarians).
-- **Real estate brokers:** a big commission year with a large tax bill, or an investment property purchase where cost segregation could matter. See our [accountant for real estate brokers in Lee's Summit](/industries/real-estate).
-- **Law firms:** starting or splitting a firm, or a trust accounting (IOLTA) concern. See our [CPA for law firms in Lee's Summit](/industries/law-firms).
-- **Engineers and architects:** firm growth or new partners. See our [professional services accountant in Lee's Summit](/industries/professional-services).
-- **Individuals:** a surprise tax bill. See our [personal tax prep and planning](/services/personal-tax-prep-planning).
-
-<!-- block: content-prose -->
-## Why clients stay with us year after year
-
-Our client base returns year after year, and that is the number we're proudest of. It comes from seasoned tax professionals who have seen your kind of problem before, and from a team that combines expertise, experience, and a team mentality. Your books and your return get close analysis from more than one set of eyes, and you know who to call.
-
-<!-- FIRM TO SUPPLY: Insert real Google reviews or a client quote here, with the client's permission. Do not publish placeholder or invented testimonials. -->
-
 <!-- block: contact-info -->
 
 <!-- block: map -->

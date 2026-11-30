@@ -66,15 +66,6 @@ icon: CreditCard
 
 Software, filing fees, travel, and client costs add up on a firm card. We look at how to put that spending to work through rewards while keeping every charge clean in your books. It is a small lever, and it is worth a look.
 
-<!-- block: content-split | variant: image-right | image: legal-practice-cpa-team.jpg | alt: "Professional team meeting around a conference table discussing client accounts" | query: "professional team meeting conference table" -->
-## A CPA team that understands how a law practice runs
-
-Every client gets close analysis and personal attention, and experienced tax professionals review your file together instead of leaving it to one person. You get a single point of contact who knows how legal practices operate. Our clients return year after year, and that comes from answering promptly and getting the work right.
-
-Law firms looking for a CPA in Lee's Summit, or anywhere across the KC metro, get a team that already knows the work: trust funds, uneven fees, partner pay, and the Clio and QuickBooks workflow.
-
-<!-- PROOF PLACEHOLDER: Firm to supply a verified client quote, retention statement, or credential for this section before publishing. Do not publish unverified claims. -->
-
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Accounting for attorneys and law firms
 

@@ -75,37 +75,7 @@ icon: CreditCard
 
 Practice spending on supplies, software, and equipment can earn real rewards when the right business card strategy is in place. We help you choose and use one wisely.
 
-<!-- block: content-split | variant: image-left | image: medical-practice-team-meeting.jpg | alt: "Medical practice owner meeting with accounting team around a conference table" | query: "healthcare practice owner meeting accountants" -->
-## One fixed monthly fee and one team that knows your practice
-
-Billing surprises are a bad fit for a practice that already runs on tight schedules. Accounting, payroll, and tax are bundled into a single fixed monthly fee, so you know what the year costs before it starts. No hourly meter runs when you pick up the phone with a question.
-
-You also get a dedicated point of contact who understands how medical practices work: revenue cycles, staffing costs, equipment purchases, and retirement planning. Behind that person is a team of seasoned tax professionals who each look closely at your numbers. Close analysis and personal attention are the standard, not an upgrade. It is a big reason clients return year after year.
-
-If you are comparing options for a CPA for medical practices in Kansas City, ask every firm one question: who will I actually talk to, and what will it cost? Our answers are simple. It is one team, and it is one fixed fee. We offer medical business accounting services with that same promise.
-
 <!-- PLACEHOLDER: Insert a client-supplied testimonial, credential, or review here. Do not publish until the client provides approved text. -->
-
-<!-- block: process-steps | variant: horizontal -->
-## An accountant who calls back
-
-Responsiveness and timely advice are values at Parker Swearngin. If you are a physician looking for a CPA for doctors, or any provider looking for an accountant for healthcare providers in the Kansas City metro, switching is more straightforward than you might expect.
-
-### Intro conversation
-
-We talk about your practice, what is frustrating you now, and what you need next.
-
-### Review of books and last return
-
-We look at your current books and most recent tax return to see where things stand.
-
-### Transition plan
-
-We map out the handoff, including payroll and filing dates, so nothing is missed.
-
-### First month of clean reporting
-
-You receive current books and a plain-language review of your numbers.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Accountant for medical professionals
