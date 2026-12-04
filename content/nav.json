@@ -58,13 +58,15 @@
       "children": [
         {
           "label": "Janet Williams",
-          "url": "/who-we-are/janet-williams"
+          "url": "/who-we-are/janet-williams",
+          "children": [
+            {
+              "label": "Angela Parker",
+              "url": "/who-we-are/janet-williams/angela-parker"
+            }
+          ]
         }
       ]
-    },
-    {
-      "label": "Angela Parker",
-      "url": "/who-we-are/angela-parker"
     },
     {
       "label": "Pricing",
