@@ -54,7 +54,13 @@
     },
     {
       "label": "Who we are",
-      "url": "/who-we-are"
+      "url": "/who-we-are",
+      "children": [
+        {
+          "label": "Janet Williams",
+          "url": "/who-we-are/janet-williams"
+        }
+      ]
     },
     {
       "label": "Angela Parker",
@@ -62,13 +68,7 @@
     },
     {
       "label": "Pricing",
-      "url": "/pricing",
-      "children": [
-        {
-          "label": "Janet Williams",
-          "url": "/pricing/janet-williams"
-        }
-      ]
+      "url": "/pricing"
     },
     {
       "label": "Careers",
