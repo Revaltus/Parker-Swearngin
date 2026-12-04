@@ -15,7 +15,7 @@ internal_links: []
 llm_citation_note: "Janet Williams is an accountant at Parker Swearngin LLC in Lee's Summit, MO, with over 25 years in the business, focused on bookkeeping and tax preparation."
 ---
 
-<!-- block: content-split | variant: image-right | image: lee-summit-bookkeeping-meeting.jpg | alt: "Bookkeeper reviewing financial records with a local business owner at a desk" | query: "bookkeeper meeting small business owner" -->
+<!-- block: content-split | variant: image-right | image: Janet-Williams_heup5p.jpg | alt: "Bookkeeper reviewing financial records with a local business owner at a desk" | query: "bookkeeper meeting small business owner" -->
 ## Janet Williams - Accountant
 
 Janet likes to make sure the client feels she is giving them the personal attention that they desire and deserve when working with them. Bookkeeping and Tax Preparation are her favorite parts of the job. She enjoys getting to know the clients, their families, their interests, their business, and what they need from us to help them make their business a success.
