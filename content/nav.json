@@ -63,6 +63,10 @@
         {
           "label": "Angela Parker",
           "url": "/who-we-are/angela-parker"
+        },
+        {
+          "label": "Jennifer Swearngin",
+          "url": "/who-we-are/jennifer-swearngin"
         }
       ]
     },
@@ -87,10 +91,6 @@
     {
       "label": "Contact",
       "url": "/contact"
-    },
-    {
-      "label": "Jennifer Swearngin",
-      "url": "/who-we-are/jennifer-swearngin"
     }
   ],
   "cta": {
