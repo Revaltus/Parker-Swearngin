@@ -22,4 +22,4 @@ old_url,new_url,status_code,reason
 /veterinarians,/specialties/veterinarians,301,Nested via nav editor
 /professional-services,/specialties/professional-services,301,Nested via nav editor
 /industries/law-firms,/specialties/law-firms,301,Relocated via AI
-/who-we-are/janet-williams,/pricing/janet-williams,301,Nested via nav editor
+/pricing/janet-williams,/who-we-are/janet-williams,301,Nested via nav editor
