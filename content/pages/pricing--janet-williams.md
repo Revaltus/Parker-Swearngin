@@ -1,11 +1,11 @@
 ---
 title: "Janet Williams | Parker Swearngin LLC"
-url: "/who-we-are/janet-williams"
+url: "/pricing/janet-williams"
 meta_title: "Janet Williams, Accountant | Parker Swearngin LLC"
 meta_description: "Meet Janet Williams, an accountant at Parker Swearngin LLC in Lee's Summit, MO, with over 25 years of experience in bookkeeping and tax preparation."
 target_keyword: "CPA in Lee's Summit MO"
 secondary_keywords: ["accountant Lee's Summit Missouri","bookkeeping services Lee's Summit MO","tax preparation Lee's Summit MO","Parker Swearngin LLC Lee's Summit accountant"]
-canonical_url: "https://parkerswearngin.com/who-we-are/janet-williams"
+canonical_url: "https://parkerswearngin.com/pricing/janet-williams"
 schema_markup: "WebPage"
 hero: "page-header"
 hero_subhead: "Personal attention, bookkeeping, and tax preparation"
