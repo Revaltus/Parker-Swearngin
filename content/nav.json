@@ -67,6 +67,10 @@
         {
           "label": "Jennifer Swearngin",
           "url": "/who-we-are/jennifer-swearngin"
+        },
+        {
+          "label": "Kathy Lange",
+          "url": "/who-we-are/kathy-lange"
         }
       ]
     },
@@ -91,10 +95,6 @@
     {
       "label": "Contact",
       "url": "/contact"
-    },
-    {
-      "label": "Kathy Lange",
-      "url": "/who-we-are/kathy-lange"
     }
   ],
   "cta": {
