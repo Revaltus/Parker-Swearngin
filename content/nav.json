@@ -54,7 +54,25 @@
     },
     {
       "label": "Who we are",
-      "url": "/who-we-are"
+      "url": "/who-we-are",
+      "children": [
+        {
+          "label": "Janet Williams",
+          "url": "/who-we-are/janet-williams"
+        },
+        {
+          "label": "Angela Parker",
+          "url": "/who-we-are/angela-parker"
+        },
+        {
+          "label": "Jennifer Swearngin",
+          "url": "/who-we-are/jennifer-swearngin"
+        },
+        {
+          "label": "Kathy Lange",
+          "url": "/who-we-are/kathy-lange"
+        }
+      ]
     },
     {
       "label": "Pricing",
