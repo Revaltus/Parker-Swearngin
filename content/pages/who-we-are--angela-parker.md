@@ -1,11 +1,11 @@
 ---
 title: "Angela Parker | Parker Swearngin LLC"
-url: "/who-we-are/janet-williams/angela-parker"
+url: "/who-we-are/angela-parker"
 meta_title: "Angela Parker, CPA in Lee's Summit MO | Parker Swearngin"
 meta_description: "Meet Angela Parker, CPA, JD, LL.M., Partner at Parker Swearngin. Certified for Federal Tax Court, she gets to know clients and their families to plan business and personal taxes."
 target_keyword: "CPA in Lee's Summit MO"
 secondary_keywords: ["Angela Parker CPA Lee's Summit","tax attorney CPA Lee's Summit MO","Federal Tax Court CPA Missouri","tax planning Lee's Summit Missouri","business tax liability planning Lee's Summit","personal tax liability planning Kansas City","small business CPA Lee's Summit","CPA firm Lee's Summit Missouri"]
-canonical_url: "https://parkerswearngin.com/who-we-are/janet-williams/angela-parker"
+canonical_url: "https://parkerswearngin.com/who-we-are/angela-parker"
 schema_markup: "WebPage"
 hero: "hero-split"
 hero_variant: "image-right"
