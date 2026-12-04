@@ -62,7 +62,13 @@
     },
     {
       "label": "Pricing",
-      "url": "/pricing"
+      "url": "/pricing",
+      "children": [
+        {
+          "label": "Janet Williams",
+          "url": "/pricing/janet-williams"
+        }
+      ]
     },
     {
       "label": "Careers",
@@ -81,10 +87,6 @@
     {
       "label": "Contact",
       "url": "/contact"
-    },
-    {
-      "label": "Janet Williams",
-      "url": "/who-we-are/janet-williams"
     }
   ],
   "cta": {
