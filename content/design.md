@@ -1,38 +1,38 @@
-<!-- Fonts: https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;700&display=swap · body-sha256:3a6a84567945fbb823b124f7915d68b49ce4751718b271a85a1b2b81b3d906fe -->
+<!-- Fonts: https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Source+Sans+3:wght@400;500;700&family=Playfair+Display:wght@400;500;700&display=swap · body-sha256:de1600855fb29d3502fb56dc607a6ee2c11bea589a2c75179e418444fc873dd3 -->
 ---
 version: alpha
 name: "Parker Swearngin LLC"
 description: "Design system for the Parker Swearngin LLC website rebuild."
 colors:
-  primary: "#295234"
-  secondary: "#063216"
-  complementary: "#d8efdc"
-  action: "#a26600"
-  near-black: "#131b14"
-  near-white: "#f7fbf8"
-  on-action: "#f7fbf8"
-  on-primary: "#f7fbf8"
+  primary: "#3b2140"
+  secondary: "#f5ece3"
+  complementary: "#f6e6c4"
+  action: "#1d5a4c"
+  near-black: "#1f1424"
+  near-white: "#fdf9f4"
+  on-action: "#fdf9f4"
+  on-primary: "#fdf9f4"
 typography:
   h1:
-    fontFamily: "Nunito"
+    fontFamily: "DM Sans"
     fontSize: "3rem"
     fontWeight: 700
     lineHeight: 1.1
     letterSpacing: "-0.02em"
   h2:
-    fontFamily: "Nunito"
+    fontFamily: "DM Sans"
     fontSize: "2rem"
     fontWeight: 700
     lineHeight: 1.2
   body-md:
-    fontFamily: "Nunito"
+    fontFamily: "Source Sans 3"
     fontSize: "1rem"
     lineHeight: 1.6
   body-sm:
-    fontFamily: "Nunito"
+    fontFamily: "Source Sans 3"
     fontSize: "0.875rem"
   label-caps:
-    fontFamily: "Nunito"
+    fontFamily: "DM Sans"
     fontSize: "0.75rem"
     letterSpacing: "0.08em"
 rounded:
@@ -40,14 +40,14 @@ rounded:
   sm: "4px"
   md: "8px"
   lg: "16px"
-  pill: "8px"
+  pill: "9999px"
 spacing:
   xs: "4px"
   sm: "8px"
   md: "16px"
   lg: "24px"
-  xl: "64px"
-  2xl: "128px"
+  xl: "48px"
+  2xl: "96px"
 components:
   button-primary:
     backgroundColor: "{colors.action}"
@@ -87,7 +87,7 @@ components:
 
 Parker Swearngin LLC in Lee's Summit, MO founded Unknown should feel **Friendly and professional**.
 
-Visual direction is modern: clean type, generous whitespace, confident accents.
+Visual direction is editorial: considered hierarchy, a comfortable measure, room for long reads.
 
 ## Voice & Tone
 
@@ -99,15 +99,15 @@ Visual direction is modern: clean type, generous whitespace, confident accents.
 
 ## Colors
 
-The palette is rooted in **Primary** as the structural primary and **Action** as the action color used sparingly for CTAs. Near-black (#131b14) and near-white (#f7fbf8) provide high-contrast surface pairings. The complementary accent (#d8efdc) is reserved for badges and visual punctuation — never large fills.
+The palette is rooted in **primary #3b2140** as the structural primary and **action #1d5a4c** as the action color used sparingly for CTAs. Near-black (#1f1424) and near-white (#fdf9f4) provide high-contrast surface pairings. The complementary accent (#f6e6c4) is reserved for badges and visual punctuation — never large fills.
 
 ## Typography
 
-Nunito for headlines, Nunito for body copy. Rounded forms throughout give the typography an approachable, human feel. Body sizes step up to 1rem for comfortable long-form reading.
+DM Sans for headlines, Source Sans 3 for body copy, Playfair Display as the accent face (emphasis words, numerals).
 
 ## Layout
 
-Spacing scale is **airy**: 16px unit, 64px section gutter, 128px between major sections. Generous whitespace; reads as confident. Container max-width 1200px. Single-column on mobile, two-column at md+.
+Spacing scale is **balanced**: 16px unit, 48px section gutter, 96px between major sections. Default for marketing layouts. Container max-width 1200px. Single-column on mobile, two-column at md+.
 
 ## Elevation & Depth
 
@@ -115,7 +115,7 @@ Use navy-tinted shadows, not pure black. At rest: `0 1px 2px rgba(0, 59, 113, 0.
 
 ## Shapes
 
-Soft 8px corners give the system a current, approachable feel without going soft. Cards and inputs use 8px; buttons use the pill scale. Badges always use the smallest scale (4px) for typographic anchoring.
+Full pill buttons (9999px) anchor the interactive language. Cards and inputs at 8px keep the rest of the system grounded. Badges always use the smallest scale (4px) for typographic anchoring.
 
 ## Components
 
@@ -125,10 +125,21 @@ Button-primary is the action color with on-action text and pill (or roundness-sc
 
 **Do**
 - Use the action color for one CTA per screen
-- Keep hero copy short — let typography and whitespace carry the weight
+- Give long-form pages room: considered hierarchy and a comfortable measure
 - Pair CTAs against high-contrast backgrounds
 
 **Don't**
 - Don't put the action color on the primary background
 - Don't use generic black shadows
 - Don't introduce a third heading font
+
+## Design direction
+
+The current look was set in the Design Studio: **Porch Light Arches** — Plum ink, gold lamplight and arched doorway frames: a friendly front door to one team and one fixed monthly fee.
+
+- Hero: an arch-topped photo frame with a deeper gold lamplight ring and plum hairline, and a dotted arch panel behind it. On mobile the dots move down behind the photo, clear of the headline.
+- Hero kicker: set in italic Playfair at sentence case with a forest-teal pill marker, so the serif accent voice shows in the fold. The navbar CTA is a plum outline, leaving the teal fill as the one…
+- Service cards: 28px tinted cards with a dotted arch corner, circular icon badges ringed in gold-cream, a three-dot divider under the heading and a plum-shadowed hover lift. All buttons are pills.
+- Industry band: the plum ink band carries a dot-grid texture and a gold lamp glow. Each vertical sits in a translucent rounded tile with an oversized italic numeral.
+- CTA banner (layout.ctaBanner centered): concentric gold lamplight rings rise from the lower corner over dotted texture, so the closing ask feels warm and dimensional.
+- Content split and texture: leaf-shaped frames with a gold ring and dotted arch behind them. Dot-grid linework on the topbar, page header and stats bar. A plum-to-teal duotone grade on photos.…

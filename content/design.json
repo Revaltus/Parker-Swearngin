@@ -1,26 +1,35 @@
 {
   "typography": {
-    "headingFont": "Nunito",
-    "bodyFont": "Nunito",
-    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;700&display=swap",
-    "accentFont": "Fraunces"
+    "headingFont": "DM Sans",
+    "bodyFont": "Source Sans 3",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Source+Sans+3:wght@400;500;700&family=Playfair+Display:wght@400;500;700&display=swap",
+    "accentFont": "Playfair Display"
   },
-  "roundness": "soft",
-  "density": "airy",
-  "visualFeel": "modern",
+  "roundness": "pill",
+  "density": "balanced",
+  "visualFeel": "editorial",
   "spacing": {
     "xs": "4px",
-    "sm": "8px",
-    "md": "16px",
-    "lg": "24px",
-    "xl": "64px",
-    "2xl": "128px"
+    "sm": "10px",
+    "md": "18px",
+    "lg": "28px",
+    "xl": "56px",
+    "2xl": "104px"
   },
   "radius": {
     "none": "0px",
-    "sm": "4px",
-    "md": "8px",
-    "lg": "16px",
-    "pill": "8px"
+    "sm": "8px",
+    "md": "16px",
+    "lg": "28px",
+    "pill": "999px"
+  },
+  "darkSections": true,
+  "style": {
+    "cards": "flat",
+    "footer": "light"
+  },
+  "layout": {
+    "ctaBanner": "centered",
+    "testimonials": "featured"
   }
 }

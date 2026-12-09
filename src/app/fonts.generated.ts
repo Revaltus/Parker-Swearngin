@@ -3,16 +3,23 @@
 // The Revaltus platform rewrites it when the site fonts change (Design Studio / Theme Studio).
 
 import type { CSSProperties } from 'react'
-import { Nunito, Fraunces, Geist_Mono } from 'next/font/google'
+import { DM_Sans, Source_Sans_3, Playfair_Display, Geist_Mono } from 'next/font/google'
 
-const font0 = Nunito({
+const font0 = DM_Sans({
   subsets: ['latin'],
   weight: ['400', '500', '700'],
   variable: '--font-heading-loaded',
   display: 'swap',
 })
 
-const font1 = Fraunces({
+const font1 = Source_Sans_3({
+  subsets: ['latin'],
+  weight: ['400', '500', '700'],
+  variable: '--font-body-loaded',
+  display: 'swap',
+})
+
+const font2 = Playfair_Display({
   subsets: ['latin'],
   weight: ['400', '500'],
   style: ['normal', 'italic'],
@@ -20,7 +27,7 @@ const font1 = Fraunces({
   display: 'swap',
 })
 
-const font2 = Geist_Mono({
+const font3 = Geist_Mono({
   subsets: ['latin'],
   weight: ['400', '500'],
   variable: '--font-mono-loaded',
@@ -28,9 +35,7 @@ const font2 = Geist_Mono({
 })
 
 /** next/font variable classes for <html className>. */
-export const fontVariables = `${font0.variable} ${font1.variable} ${font2.variable}`
+export const fontVariables = `${font0.variable} ${font1.variable} ${font2.variable} ${font3.variable}`
 
 /** Roles sharing a family point at the loaded variable (applied as <html style>). */
-export const fontAliases: CSSProperties = {
-  '--font-body-loaded': 'var(--font-heading-loaded)',
-} as CSSProperties
+export const fontAliases: CSSProperties = {}
