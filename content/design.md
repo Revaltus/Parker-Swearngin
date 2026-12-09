@@ -1,38 +1,38 @@
-<!-- Fonts: https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;700&display=swap · body-sha256:3a6a84567945fbb823b124f7915d68b49ce4751718b271a85a1b2b81b3d906fe -->
+<!-- Fonts: https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Public+Sans:wght@400;500;700&family=Libre+Caslon+Text:wght@400;500;700&display=swap · body-sha256:0510fd0a3b9416e1df16076b9f374053faa9f82641beead4f11b3bbdd6640bc5 -->
 ---
 version: alpha
 name: "Parker Swearngin LLC"
 description: "Design system for the Parker Swearngin LLC website rebuild."
 colors:
-  primary: "#295234"
-  secondary: "#063216"
-  complementary: "#d8efdc"
-  action: "#a26600"
-  near-black: "#131b14"
-  near-white: "#f7fbf8"
-  on-action: "#f7fbf8"
-  on-primary: "#f7fbf8"
+  primary: "#14294a"
+  secondary: "#e6ecf4"
+  complementary: "#f1e4cf"
+  action: "#b23f14"
+  near-black: "#0f1a2b"
+  near-white: "#fbf9f4"
+  on-action: "#fbf9f4"
+  on-primary: "#fbf9f4"
 typography:
   h1:
-    fontFamily: "Nunito"
+    fontFamily: "Manrope"
     fontSize: "3rem"
     fontWeight: 700
     lineHeight: 1.1
     letterSpacing: "-0.02em"
   h2:
-    fontFamily: "Nunito"
+    fontFamily: "Manrope"
     fontSize: "2rem"
     fontWeight: 700
     lineHeight: 1.2
   body-md:
-    fontFamily: "Nunito"
+    fontFamily: "Public Sans"
     fontSize: "1rem"
     lineHeight: 1.6
   body-sm:
-    fontFamily: "Nunito"
+    fontFamily: "Public Sans"
     fontSize: "0.875rem"
   label-caps:
-    fontFamily: "Nunito"
+    fontFamily: "Manrope"
     fontSize: "0.75rem"
     letterSpacing: "0.08em"
 rounded:
@@ -40,14 +40,14 @@ rounded:
   sm: "4px"
   md: "8px"
   lg: "16px"
-  pill: "8px"
+  pill: "4px"
 spacing:
   xs: "4px"
   sm: "8px"
   md: "16px"
   lg: "24px"
-  xl: "64px"
-  2xl: "128px"
+  xl: "48px"
+  2xl: "96px"
 components:
   button-primary:
     backgroundColor: "{colors.action}"
@@ -87,7 +87,7 @@ components:
 
 Parker Swearngin LLC in Lee's Summit, MO founded Unknown should feel **Friendly and professional**.
 
-Visual direction is modern: clean type, generous whitespace, confident accents.
+Visual direction is editorial: considered hierarchy, a comfortable measure, room for long reads.
 
 ## Voice & Tone
 
@@ -99,15 +99,15 @@ Visual direction is modern: clean type, generous whitespace, confident accents.
 
 ## Colors
 
-The palette is rooted in **Primary** as the structural primary and **Action** as the action color used sparingly for CTAs. Near-black (#131b14) and near-white (#f7fbf8) provide high-contrast surface pairings. The complementary accent (#d8efdc) is reserved for badges and visual punctuation — never large fills.
+The palette is rooted in **primary #14294a** as the structural primary and **action #b23f14** as the action color used sparingly for CTAs. Near-black (#0f1a2b) and near-white (#fbf9f4) provide high-contrast surface pairings. The complementary accent (#f1e4cf) is reserved for badges and visual punctuation — never large fills.
 
 ## Typography
 
-Nunito for headlines, Nunito for body copy. Rounded forms throughout give the typography an approachable, human feel. Body sizes step up to 1rem for comfortable long-form reading.
+Manrope for headlines, Public Sans for body copy, Libre Caslon Text as the accent face (emphasis words, numerals).
 
 ## Layout
 
-Spacing scale is **airy**: 16px unit, 64px section gutter, 128px between major sections. Generous whitespace; reads as confident. Container max-width 1200px. Single-column on mobile, two-column at md+.
+Spacing scale is **balanced**: 16px unit, 48px section gutter, 96px between major sections. Default for marketing layouts. Container max-width 1200px. Single-column on mobile, two-column at md+.
 
 ## Elevation & Depth
 
@@ -115,7 +115,7 @@ Use navy-tinted shadows, not pure black. At rest: `0 1px 2px rgba(0, 59, 113, 0.
 
 ## Shapes
 
-Soft 8px corners give the system a current, approachable feel without going soft. Cards and inputs use 8px; buttons use the pill scale. Badges always use the smallest scale (4px) for typographic anchoring.
+Sharp 4px corners throughout signal precision and tradition. Buttons share the same 4px radius — no pill shapes. Badges always use the smallest scale (4px) for typographic anchoring.
 
 ## Components
 
@@ -125,10 +125,21 @@ Button-primary is the action color with on-action text and pill (or roundness-sc
 
 **Do**
 - Use the action color for one CTA per screen
-- Keep hero copy short — let typography and whitespace carry the weight
+- Give long-form pages room: considered hierarchy and a comfortable measure
 - Pair CTAs against high-contrast backgrounds
 
 **Don't**
 - Don't put the action color on the primary background
 - Don't use generic black shadows
 - Don't introduce a third heading font
+
+## Design direction
+
+The current look was set in the Design Studio: **Ledger & Linen** — Ruled ledger paper, navy ink and a copper stamp: a fixed monthly fee you can read line by line.
+
+- Hero: the statement block becomes a ruled ledger sheet. Faint horizontal rules and corner ripple arcs sit behind the type, the accent word gets a sand highlighter band, and the image frame sits on…
+- Service cards (layout.cards list): each service is a ledger row with a navy spine, a faint ruled-paper fill, a copper corner tab and a hover lift that turns the spine copper.
+- Industry band: the ink band carries a fine graph-paper grid and a soft sand glow. Dividers and numerals are enlarged so the six niches read like indexed ledger entries.
+- Texture system: the CTA banner gets concentric corner arcs plus diagonal pinstripes. The stats bar, page header and footer share the pinstripe, and the footer and nav get double-rule edges.
+- Imagery: mono image treatment with a re-tinted navy-to-copper duotone grade, so mixed stock photos read as one navy-ink set, plus offset sand-shadow frames on split images.
+- Type and structure: Manrope + Libre Caslon italic accent, mono small-cap eyebrows, sharp corners, bold uppercase buttons, inverted navy nav, and the split FAQ layout.

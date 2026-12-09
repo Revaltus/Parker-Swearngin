@@ -17,12 +17,12 @@
     "hours": "Mon–Fri 9:00am–5:00pm; Sat and Sun closed"
   },
   "palette": {
-    "primary": "#295234",
-    "secondary": "#063216",
-    "complementary": "#d8efdc",
-    "action": "#a26600",
-    "nearBlack": "#131b14",
-    "nearWhite": "#f7fbf8"
+    "primary": "#14294a",
+    "secondary": "#e6ecf4",
+    "complementary": "#f1e4cf",
+    "action": "#b23f14",
+    "nearBlack": "#0f1a2b",
+    "nearWhite": "#fbf9f4"
   },
   "social": [
     {
