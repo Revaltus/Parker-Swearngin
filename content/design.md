@@ -1,4 +1,4 @@
-<!-- Fonts: https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Source+Sans+3:wght@400;500;700&family=Playfair+Display:wght@400;500;700&display=swap · body-sha256:de1600855fb29d3502fb56dc607a6ee2c11bea589a2c75179e418444fc873dd3 -->
+<!-- Fonts: https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Source+Sans+3:wght@400;500;700&family=Playfair+Display:wght@400;500;700&display=swap · body-sha256:1f5728ed7e961379d2f59241f37a7172958a8f013f90e18d6ac8c648f900a57b -->
 ---
 version: alpha
 name: "Parker Swearngin LLC"
@@ -135,11 +135,4 @@ Button-primary is the action color with on-action text and pill (or roundness-sc
 
 ## Design direction
 
-The current look was set in the Design Studio: **Porch Light Arches** — Plum ink, gold lamplight and arched doorway frames: a friendly front door to one team and one fixed monthly fee.
-
-- Hero: an arch-topped photo frame with a deeper gold lamplight ring and plum hairline, and a dotted arch panel behind it. On mobile the dots move down behind the photo, clear of the headline.
-- Hero kicker: set in italic Playfair at sentence case with a forest-teal pill marker, so the serif accent voice shows in the fold. The navbar CTA is a plum outline, leaving the teal fill as the one…
-- Service cards: 28px tinted cards with a dotted arch corner, circular icon badges ringed in gold-cream, a three-dot divider under the heading and a plum-shadowed hover lift. All buttons are pills.
-- Industry band: the plum ink band carries a dot-grid texture and a gold lamp glow. Each vertical sits in a translucent rounded tile with an oversized italic numeral.
-- CTA banner (layout.ctaBanner centered): concentric gold lamplight rings rise from the lower corner over dotted texture, so the closing ask feels warm and dimensional.
-- Content split and texture: leaf-shaped frames with a gold ring and dotted arch behind them. Dot-grid linework on the topbar, page header and stats bar. A plum-to-teal duotone grade on photos.…
+The current look was set in the Design Studio: **hero CSS**

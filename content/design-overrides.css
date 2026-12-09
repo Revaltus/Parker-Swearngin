@@ -8,6 +8,9 @@
     --c5-media-grade-fill: linear-gradient(160deg,var(--color-primary) 0%,var(--color-action) 135%)
 
 
+
+
+
 }
 [data-component="topbar"] {
     background-image: url('data:image/svg+xml;utf8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2716%27 height=%2716%27%3E%3Ccircle cx=%272%27 cy=%272%27 r=%271.3%27 fill=%27%23ffffff%27 fill-opacity=%270.14%27/%3E%3C/svg%3E');
