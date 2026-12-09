@@ -1,38 +1,38 @@
-<!-- Fonts: https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Public+Sans:wght@400;500;700&family=Libre+Caslon+Text:wght@400;500;700&display=swap · body-sha256:0510fd0a3b9416e1df16076b9f374053faa9f82641beead4f11b3bbdd6640bc5 -->
+<!-- Fonts: https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Source+Sans+3:wght@400;500;700&family=Playfair+Display:wght@400;500;700&display=swap · body-sha256:de1600855fb29d3502fb56dc607a6ee2c11bea589a2c75179e418444fc873dd3 -->
 ---
 version: alpha
 name: "Parker Swearngin LLC"
 description: "Design system for the Parker Swearngin LLC website rebuild."
 colors:
-  primary: "#14294a"
-  secondary: "#e6ecf4"
-  complementary: "#f1e4cf"
-  action: "#b23f14"
-  near-black: "#0f1a2b"
-  near-white: "#fbf9f4"
-  on-action: "#fbf9f4"
-  on-primary: "#fbf9f4"
+  primary: "#3b2140"
+  secondary: "#f5ece3"
+  complementary: "#f6e6c4"
+  action: "#1d5a4c"
+  near-black: "#1f1424"
+  near-white: "#fdf9f4"
+  on-action: "#fdf9f4"
+  on-primary: "#fdf9f4"
 typography:
   h1:
-    fontFamily: "Manrope"
+    fontFamily: "DM Sans"
     fontSize: "3rem"
     fontWeight: 700
     lineHeight: 1.1
     letterSpacing: "-0.02em"
   h2:
-    fontFamily: "Manrope"
+    fontFamily: "DM Sans"
     fontSize: "2rem"
     fontWeight: 700
     lineHeight: 1.2
   body-md:
-    fontFamily: "Public Sans"
+    fontFamily: "Source Sans 3"
     fontSize: "1rem"
     lineHeight: 1.6
   body-sm:
-    fontFamily: "Public Sans"
+    fontFamily: "Source Sans 3"
     fontSize: "0.875rem"
   label-caps:
-    fontFamily: "Manrope"
+    fontFamily: "DM Sans"
     fontSize: "0.75rem"
     letterSpacing: "0.08em"
 rounded:
@@ -40,7 +40,7 @@ rounded:
   sm: "4px"
   md: "8px"
   lg: "16px"
-  pill: "4px"
+  pill: "9999px"
 spacing:
   xs: "4px"
   sm: "8px"
@@ -99,11 +99,11 @@ Visual direction is editorial: considered hierarchy, a comfortable measure, room
 
 ## Colors
 
-The palette is rooted in **primary #14294a** as the structural primary and **action #b23f14** as the action color used sparingly for CTAs. Near-black (#0f1a2b) and near-white (#fbf9f4) provide high-contrast surface pairings. The complementary accent (#f1e4cf) is reserved for badges and visual punctuation — never large fills.
+The palette is rooted in **primary #3b2140** as the structural primary and **action #1d5a4c** as the action color used sparingly for CTAs. Near-black (#1f1424) and near-white (#fdf9f4) provide high-contrast surface pairings. The complementary accent (#f6e6c4) is reserved for badges and visual punctuation — never large fills.
 
 ## Typography
 
-Manrope for headlines, Public Sans for body copy, Libre Caslon Text as the accent face (emphasis words, numerals).
+DM Sans for headlines, Source Sans 3 for body copy, Playfair Display as the accent face (emphasis words, numerals).
 
 ## Layout
 
@@ -115,7 +115,7 @@ Use navy-tinted shadows, not pure black. At rest: `0 1px 2px rgba(0, 59, 113, 0.
 
 ## Shapes
 
-Sharp 4px corners throughout signal precision and tradition. Buttons share the same 4px radius — no pill shapes. Badges always use the smallest scale (4px) for typographic anchoring.
+Full pill buttons (9999px) anchor the interactive language. Cards and inputs at 8px keep the rest of the system grounded. Badges always use the smallest scale (4px) for typographic anchoring.
 
 ## Components
 
@@ -135,11 +135,11 @@ Button-primary is the action color with on-action text and pill (or roundness-sc
 
 ## Design direction
 
-The current look was set in the Design Studio: **Ledger & Linen** — Ruled ledger paper, navy ink and a copper stamp: a fixed monthly fee you can read line by line.
+The current look was set in the Design Studio: **Porch Light Arches** — Plum ink, gold lamplight and arched doorway frames: a friendly front door to one team and one fixed monthly fee.
 
-- Hero: the statement block becomes a ruled ledger sheet. Faint horizontal rules and corner ripple arcs sit behind the type, the accent word gets a sand highlighter band, and the image frame sits on…
-- Service cards (layout.cards list): each service is a ledger row with a navy spine, a faint ruled-paper fill, a copper corner tab and a hover lift that turns the spine copper.
-- Industry band: the ink band carries a fine graph-paper grid and a soft sand glow. Dividers and numerals are enlarged so the six niches read like indexed ledger entries.
-- Texture system: the CTA banner gets concentric corner arcs plus diagonal pinstripes. The stats bar, page header and footer share the pinstripe, and the footer and nav get double-rule edges.
-- Imagery: mono image treatment with a re-tinted navy-to-copper duotone grade, so mixed stock photos read as one navy-ink set, plus offset sand-shadow frames on split images.
-- Type and structure: Manrope + Libre Caslon italic accent, mono small-cap eyebrows, sharp corners, bold uppercase buttons, inverted navy nav, and the split FAQ layout.
+- Hero: an arch-topped photo frame with a deeper gold lamplight ring and plum hairline, and a dotted arch panel behind it. On mobile the dots move down behind the photo, clear of the headline.
+- Hero kicker: set in italic Playfair at sentence case with a forest-teal pill marker, so the serif accent voice shows in the fold. The navbar CTA is a plum outline, leaving the teal fill as the one…
+- Service cards: 28px tinted cards with a dotted arch corner, circular icon badges ringed in gold-cream, a three-dot divider under the heading and a plum-shadowed hover lift. All buttons are pills.
+- Industry band: the plum ink band carries a dot-grid texture and a gold lamp glow. Each vertical sits in a translucent rounded tile with an oversized italic numeral.
+- CTA banner (layout.ctaBanner centered): concentric gold lamplight rings rise from the lower corner over dotted texture, so the closing ask feels warm and dimensional.
+- Content split and texture: leaf-shaped frames with a gold ring and dotted arch behind them. Dot-grid linework on the topbar, page header and stats bar. A plum-to-teal duotone grade on photos.…

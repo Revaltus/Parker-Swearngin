@@ -3,25 +3,25 @@
 // The Revaltus platform rewrites it when the site fonts change (Design Studio / Theme Studio).
 
 import type { CSSProperties } from 'react'
-import { Manrope, Public_Sans, Libre_Caslon_Text, Geist_Mono } from 'next/font/google'
+import { DM_Sans, Source_Sans_3, Playfair_Display, Geist_Mono } from 'next/font/google'
 
-const font0 = Manrope({
+const font0 = DM_Sans({
   subsets: ['latin'],
   weight: ['400', '500', '700'],
   variable: '--font-heading-loaded',
   display: 'swap',
 })
 
-const font1 = Public_Sans({
+const font1 = Source_Sans_3({
   subsets: ['latin'],
   weight: ['400', '500', '700'],
   variable: '--font-body-loaded',
   display: 'swap',
 })
 
-const font2 = Libre_Caslon_Text({
+const font2 = Playfair_Display({
   subsets: ['latin'],
-  weight: ['400'],
+  weight: ['400', '500'],
   style: ['normal', 'italic'],
   variable: '--font-accent-loaded',
   display: 'swap',
