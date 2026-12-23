@@ -48,9 +48,9 @@ Two details are worth knowing. On higher-value vehicles, the IRS may require an 
 
 When people search for car leasing tax deductions, they often find claims that leasing is the better write-off. In many cases the first-year deduction is smaller than with buying. Leasing's strengths are cash flow and simplicity.
 
-## A $58,000 truck, bought and leased side by side
+## Buying and leasing a work truck, side by side
 
-Here is a hypothetical, not a quote and not a real client story. Imagine an HVAC company owner weighing a heavy-duty pickup for daily service calls. Here is how the two paths might compare in general terms:
+For a heavy-duty pickup used on daily service calls, here is how the two paths generally compare:
 
 | | Buy with a loan | Lease |
 |---|---|---|
