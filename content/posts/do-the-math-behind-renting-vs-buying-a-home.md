@@ -19,7 +19,7 @@ faq_block: [{"question":"Is renting better than buying a home?","answer":"Not au
 ---
 Many business owners start the housing question with the monthly payment. A mortgage payment next to a rent payment can look like an easy call in either direction, especially once equity enters the conversation. The fuller picture also includes what the purchase does to your balance sheet and your cash flow. To weigh buying vs renting a home financially, it helps to treat it the way our team treats any large commitment: as a line on your personal financial statement.
 
-If you own an HVAC company, work as a subcontractor, or run another business with income that rises and falls, that line matters even more. A purchase in Lee's Summit or elsewhere in KC has to work in your slowest months, not only your best ones.
+Owners of HVAC companies, subcontractors, and other businesses with income that rises and falls feel that line even more. A purchase in Lee's Summit or elsewhere in KC has to work in your slowest months, not only your best ones.
 
 ## Start with your personal financial statement, not the listing
 
@@ -32,7 +32,7 @@ Before you compare listings and rental options, gather four pieces of informatio
 
 Homeownership is often linked with building wealth, and for many households it plays that role. It also tends to work best for people with stable income, savings, and time. Your statement helps show whether a purchase fits your current position or whether it would tie up more of your resources than you would like.
 
-## What a $400,000 home in Lee's Summit costs in year one
+## What buying a home in Lee's Summit costs in year one
 
 A fair comparison looks beyond the monthly payment. Consider each side of the ledger.
 
@@ -90,7 +90,7 @@ Buying carries meaningful costs at both ends: closing costs when you purchase, a
 
 Over a longer horizon, the picture often changes. A fixed mortgage payment stays steady while rent tends to move, appreciation can compound, and the one-time costs are spread over more years. Where the break-even point lands depends on your rate, your price, and local rent trends.
 
-If your business might relocate, you might sell it, or you plan to expand to a second location in the near term, those are reasons to be thoughtful about a purchase.
+A planned relocation, a sale of the business, or a second location in the near term are all reasons to be thoughtful about a purchase.
 
 ## A rent vs buy calculator is only as good as its inputs
 
