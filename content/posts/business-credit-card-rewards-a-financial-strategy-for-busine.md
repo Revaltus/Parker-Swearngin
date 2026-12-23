@@ -19,7 +19,7 @@ faq_block: [{"question":"Are credit card rewards taxable for businesses?","answe
 ---
 Many business owners in Lee's Summit and across KC pick up a business credit card because a supply house or bank offered one, and that is a perfectly reasonable way to start. It also helps to step back once in a while and ask whether the card still fits the way the business spends, and whether the rewards are worth more than the fees and interest that come with them.
 
-A business credit card rewards strategy is simple in concept. Choose a card structure that matches your real spending, use the billing cycle to support cash flow, pay the balance in full, and keep the bookkeeping organized so the tax side stays straightforward. The examples below are hypothetical and draw on the kinds of businesses our team supports: HVAC, drywall, concrete, and asphalt subcontractors, and other service-based businesses with payroll, fuel, and materials bills that keep coming.
+A business credit card rewards strategy is simple in concept. Choose a card structure that matches your real spending, use the billing cycle to support cash flow, pay the balance in full, and keep the bookkeeping organized so the tax side stays straightforward. The examples below draw on the kinds of businesses our team supports: HVAC, drywall, concrete, and asphalt subcontractors, and other service-based businesses with payroll, fuel, and materials bills that keep coming.
 
 ## Match the card to your spending, not the sign-up bonus
 
@@ -31,7 +31,7 @@ Your largest bucket should guide the card you choose. A card with a high reward 
 
 ## Compare flat-rate cards and category cards
 
-Imagine a hypothetical HVAC business whose spending is mostly materials from suppliers, with smaller amounts going to fuel, software, and phones. A flat-rate cash-back card rewards every purchase equally. A category card pays a higher rate on a specific category, such as fuel, and less on everything else.
+Many HVAC businesses spend mostly on materials from suppliers, with smaller amounts going to fuel, software, and phones. A flat-rate cash-back card rewards every purchase equally. A category card pays a higher rate on a specific category, such as fuel, and less on everything else.
 
 If materials make up most of the spending, the flat-rate card may come out ahead, because the bonus category covers only a small slice of purchases. Category cards can also come with caps and rotating rules to track. On the other hand, if one bonus category represents a large share of spending, a category card can make sense. The way to know is to run your own numbers instead of relying on the headline rate.
 
@@ -44,7 +44,7 @@ Two other checks belong on the list before you apply:
 
 The bigger win for many subcontractors is not the 2%. It is timing.
 
-Picture a hypothetical drywall business that buys board and compound early in a billing cycle. The card statement does not close until the end of that cycle, and the payment is due a few weeks after that. Depending on timing, that can mean well over a month before cash leaves the account. If the general contractor pays progress billings on a similar schedule, the job's payment may arrive around the time the card bill is due.
+When a drywall business buys board and compound early in a billing cycle, the card statement does not close until the end of that cycle, and the payment is due a few weeks after that. Depending on timing, that can mean well over a month before cash leaves the account. If the general contractor pays progress billings on a similar schedule, the job's payment may arrive around the time the card bill is due.
 
 That float can be a useful cash-flow tool. It can give you room to make payroll on time, bridge a slower-paying GC, and avoid reaching for a line of credit. The [SBA's guidance on managing your business finances](https://www.sba.gov/business-guide/manage-your-business/manage-your-finances) treats cash-flow planning as a core habit, and a well-timed card is one practical way to do it.
 
