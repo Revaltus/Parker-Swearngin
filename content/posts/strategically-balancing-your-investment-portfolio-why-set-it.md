@@ -16,106 +16,84 @@ canonical_url: https://parkerswearngin.com/resources/strategically-balancing-you
 schema_markup: "FAQPage"
 answer_block: "A balanced investment portfolio needs a scheduled review, not a one-time setup, because market gains shift your mix away from your target and raise risk without your consent. Business owners should fund an operating reserve and a tax reserve first, then rebalance the long-term portfolio using the lowest-tax method available, such as new contributions or trades inside retirement accounts."
 ---
-Plenty of HVAC, drywall, concrete, and asphalt owners in Kansas City have a brokerage account they opened in a good year and haven't looked at since. It made sense at the time. Then a few busy seasons went by, the crew grew, a general contractor stretched payment to 75 days, and the account kept quietly doing whatever the market told it to do. A balanced investment portfolio is not something you build once. It drifts, and the drift usually runs in the direction that hurts most.
+Running a service business in Kansas City is a full-time job. HVAC, drywall, concrete, and asphalt owners often open an investment account in a strong year, then spend the next several seasons focused on crews, bids, and customers. That is completely understandable. The challenge is that a balanced investment portfolio is not a one-time setup. Markets move the mix over time, so a periodic check-in keeps your risk where you intended it to be.
 
-This post is the tax and cash-flow framework that should sit around your investment decisions. It is general information, not advice about specific securities, and your investment advisor should still choose the funds. Our job as CPAs is to make sure the structure around those choices fits how a service business actually earns and spends money.
+This article outlines the tax and cash-flow framework that can sit around your investment decisions. It is general information, not advice about specific securities, and a licensed investment advisor should choose the funds. Our team's role is to help make sure the structure around those choices fits how a service business earns and spends money.
 
 ## Why your portfolio drifts even when you do nothing
 
-Say you start with $1,000,000 split 60 percent stocks and 40 percent bonds. That is $600,000 and $400,000. Stocks have a strong stretch and gain 40 percent while bonds stay flat. Here is what happens without a single trade:
+When one part of a portfolio grows faster than the rest, it becomes a larger share of the whole, even if you never place a trade. An account that started out evenly weighted between stocks and bonds can slowly tilt toward stocks after a strong market stretch. The result is an account carrying more risk than you originally chose.
 
-| | Start | After the rally | Share of portfolio |
-|---|---|---|---|
-| Stocks | $600,000 | $840,000 | about 68% |
-| Bonds | $400,000 | $400,000 | about 32% |
-| Total | $1,000,000 | $1,240,000 | 100% |
-
-You never chose a 68/32 mix. You chose 60/40. The account now carries more risk than you signed up for, and it will hurt more in the next downturn, which is exactly when an owner needs cash for payroll and sub payments.
-
-The Federal Reserve publishes [research notes on household finance and investment behavior](https://www.federalreserve.gov/econres/notes/feds-notes/default.htm), and a recurring theme in that kind of work is that households often leave allocations alone far longer than they intend. "Set it and forget it" feels disciplined. In practice it is a decision to let the market set your risk for you.
+That matters most in a downturn, which is often when an owner needs cash for payroll and subcontractor payments. "Set it and forget it" feels disciplined, but in practice it lets the market decide your risk level. A scheduled review puts that decision back in your hands.
 
 ## Your business is already your biggest investment
 
-Most portfolio advice assumes you work for a large employer with a steady paycheck. You don't. Your largest asset is a company whose revenue depends on weather, bid cycles, and how quickly GCs pay.
+Much portfolio advice assumes a steady paycheck from a large employer. Business owners work differently. Your largest asset is often a company whose revenue depends on weather, bid cycles, and how quickly customers pay.
 
-That matters for asset allocation strategy in two ways.
+That shapes your asset allocation strategy in two ways:
 
-First, your business income and your portfolio can fall at the same time. A slowdown in commercial build-outs or a wet spring that pushes asphalt and concrete jobs into summer can hit your revenue in the same stretch that markets are down. If your portfolio is heavy in stocks and your company is already exposed to the local cycle, you are doubling up on risk without meaning to.
+- **Business income and markets can move together.** A slow season or a delayed project can reduce revenue in the same period that markets are down. A stock-heavy portfolio on top of a business exposed to the local cycle can stack up risk.
+- **Concentration can build quietly.** Rental property, local holdings, and business relationships can all tie your net worth to the Kansas City economy. Portfolio diversification means more than owning many funds. It means asking what else in your financial life moves when your industry moves.
 
-Second, concentration sneaks in through your own backyard. An owner who also holds a rental property, a few local stocks, and shares in a supplier relationship may have 80 percent of net worth tied to the Kansas City economy. Portfolio diversification means more than owning many funds. It means asking what else in your life moves when your industry moves.
+The U.S. Small Business Administration's guidance on [managing your finances](https://www.sba.gov/business-guide/manage-your-business/manage-your-finances) is a helpful outside reference on keeping business and personal finances organized.
 
 ## Build three buckets before you pick a single fund
 
-The most useful thing we do with owners is separate money by job before talking about returns. Three buckets cover it.
+A helpful first step is to separate money by job before talking about returns. Three buckets cover it.
 
-**Bucket one: operating reserve.** This is cash in the business that covers payroll, sub payments, materials, and insurance when receivables run late. Suppose your monthly outflow is $85,000. Three months of runway is $255,000. If that cushion lives in an index fund instead of a money market account, a bad month in the market can arrive right when a GC pays late. Keep it boring and liquid.
+- **Operating reserve.** Cash in the business that covers payroll, subcontractor payments, materials, and insurance when receivables run late. Keeping it in stable, liquid accounts means a market dip does not collide with a slow-paying customer.
+- **Tax reserve.** Estimated tax payments and payroll tax deposits need their own home. The IRS publishes current [estimated tax](https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes) and payroll deposit rules, and payroll providers such as ADP offer helpful overviews of payroll tax timing. Funding this bucket helps you avoid selling investments at an awkward moment to cover a tax bill.
+- **Long-term portfolio.** What remains after the first two buckets are funded. This is the money that can ride out a down year, so it is where your risk tolerance investing decisions really apply.
 
-**Bucket two: tax reserve.** Estimated payments, payroll tax deposits, and year-end liabilities need their own home. Owners who skip this bucket often sell investments at the worst time to cover a tax bill, which can trigger more tax on top of the tax they were trying to pay.
-
-**Bucket three: long-term portfolio.** Only what remains after the first two buckets are full belongs here. This is the money that can ride out a down year, so this is where your risk tolerance investing decisions really apply.
-
-When clean books show your cash position clearly, sizing these buckets takes minutes instead of guesswork. That is one reason bookkeeping, payroll, and tax planning under one roof matters for investing too.
+When your books are clean and current, sizing these buckets is much easier. Accounting platforms such as QuickBooks from Intuit offer cash flow reporting, and our team can help set up and maintain your accounting system so your cash position is always clear.
 
 ## Match risk tolerance to your cash flow, not a quiz
 
-Risk questionnaires ask how you would feel if your account dropped 20 percent. A better question for a business owner is what happens to the company if your account drops 20 percent in the same quarter your biggest customer pays 60 days late.
+Risk questionnaires ask how you would feel if your account dropped. A more useful question for a business owner is what would happen to the company if the account dropped in the same quarter a major customer paid late.
 
-Two owners with identical net worth can have very different capacity for risk:
+Owners with similar net worth can have very different capacity for risk. Factors that matter include:
 
-- **A drywall subcontractor** with steady repeat work from three builders, 14 employees, and six months of operating cash can reasonably hold more stocks.
-- **An HVAC owner** with heavy summer revenue, thin winter months, and a line of credit used for equipment may need a more conservative mix and a larger reserve.
+- How steady and repeatable your revenue is
+- How seasonal your cash flow runs
+- How much debt, including equipment financing, the business carries
+- The size of your operating reserve
+- When you plan to step back, sell, or pass the business on
 
-Neither is wrong. The point is that your allocation should reflect how stable your business income is, how much debt you carry, and when you plan to step back. Timing matters too. An owner planning to sell in eight years has a different horizon than one planning to hand the company to a son or daughter.
+There is no single right answer. Your allocation should reflect your business, your timeline, and your comfort level, and our team can help you think through each of those.
 
 ## Rebalance with taxes in mind
 
-Portfolio rebalancing is simple in theory: sell what grew too large, buy what shrank. The tax cost is where owners get stuck and where a CPA earns the fee.
+Portfolio rebalancing is simple in theory: sell what has grown too large and buy what has shrunk. The tax side is where owners often want support. Selling appreciated investments in a taxable account can create capital gains, and higher-income taxpayers may also be subject to the net investment income tax. The IRS explains current capital gains treatment on its [capital gains and losses page](https://www.irs.gov/taxtopics/tc409) and the [net investment income tax page](https://www.irs.gov/taxtopics/tc559). State rules differ too, and many KC owners live in Kansas and work in Missouri, or the reverse, so both sides deserve a look.
 
-Back to our example. To return to 60/40, you would sell about $96,000 of stock and buy bonds. In a taxable account, if half of that $96,000 is gain, you realize $48,000 of long-term capital gain. At a 15 percent federal rate that is roughly $7,200. If your income pushes you into the 20 percent bracket, or into the 3.8 percent net investment income tax range, the bill is higher. State rules also differ across the state line, and plenty of KC owners live in Kansas and work in Missouri or the reverse, so we check both sides.
-
-That does not mean you skip rebalancing. It means you choose the cheapest way to do it. Options include:
+That does not mean skipping rebalancing. It means choosing a tax-aware way to do it. Options to discuss with our firm include:
 
 - **Redirect new money.** Send fresh contributions to the underweight asset instead of selling the overweight one.
-- **Rebalance inside retirement accounts.** Trades in a 401(k), solo 401(k), or IRA do not create current capital gains tax.
-- **Harvest losses.** If another holding is down, selling it can offset gains elsewhere. Watch the 30-day wash sale rule so the loss is not disallowed.
-- **Give appreciated shares.** If you already support a church, school, or youth league in Lee's Summit, donating appreciated stock instead of cash can move the gain out of your return.
+- **Rebalance inside retirement accounts.** Trades inside a tax-deferred retirement account generally do not create current capital gains tax.
+- **Harvest losses.** Selling a holding at a loss can offset gains elsewhere. The IRS wash sale rule disallows the loss if you buy substantially identical securities within 30 days before or after the sale.
+- **Give appreciated shares.** If you support a church, school, or youth league in Lee's Summit, donating appreciated investments instead of cash may be an option. IRS rules on holding period and deduction limits apply.
 
-None of these choices is obvious from a brokerage statement alone. They depend on your bracket, your basis, and what else is happening on your return this year.
+The right choice depends on your tax bracket, your basis, and what else is happening on your return this year.
 
 ## Let your entity and retirement plan do some of the work
 
-For business owners, the best rebalancing tool is often the business itself. Retirement plan analysis is part of what we advise on, because the plan you choose changes both your tax bill and your portfolio.
+For business owners, one of the most useful rebalancing tools is the business itself. We advise on retirement plan analysis and entity type analysis because both change your tax picture and your portfolio.
 
-If you operate as an S corporation, your W-2 salary affects how much you can contribute to certain plans, so entity type analysis and retirement planning belong in the same conversation. Once you have W-2 employees on the crew, the plan you pick also affects what you may need to offer them. A SEP IRA that looks cheap for the owner can become expensive when eligible employees must be covered. A solo 401(k) stops being an option once you hire. These are decisions to make before you open the account, not after.
+If you operate as an S corporation, your W-2 salary can affect how much you may contribute to certain plans. Once you have employees, the plan you choose can also affect what you must offer them. A SEP IRA, a SIMPLE IRA, and a solo 401(k) each follow different eligibility and employee coverage rules, and a solo 401(k) is generally designed for owners without employees other than a spouse. The IRS publishes current rules and annual contribution limits on its [retirement plans for small business](https://www.irs.gov/retirement-plans/plan-sponsor/retirement-plans-for-small-business-sep-simple-and-qualified-plans) pages, and those limits change from year to year, so confirm them before you contribute. It is best to make these decisions before you open an account.
 
-Retirement contributions also give you a built-in way to shift allocation. Directing a year-end contribution into the underweight asset is a rebalance with a tax deduction attached.
-
-For owners with larger estates or a business they hope to pass on, the team includes a CPA who also holds a JD and an LL.M, which helps when portfolio decisions overlap with succession and estate questions. The [AICPA's personal financial planning resources](https://www.aicpa-cima.com/topic/personal-financial-planning) are a good outside reference if you want to see how CPAs approach this kind of planning more broadly.
+Retirement contributions also give you a built-in way to shift allocation. Directing a contribution toward the underweight asset can be a rebalance with a potential tax benefit attached.
 
 ## A yearly review that takes one meeting
 
-You do not need to watch markets daily. You need a repeatable review. A good one fits in a single sitting and covers:
+You do not need to watch markets daily. You need a repeatable review that fits in a single sitting and covers:
 
-1. **Cash position.** Is the operating reserve still three or more months of outflow, given payroll growth and slower-paying customers?
-2. **Tax projection.** What will you owe this year, and is the tax reserve funded?
-3. **Allocation drift.** Is any asset class more than 5 percentage points away from target?
-4. **Retirement contributions.** Have you used the plan available to you, and does it still fit your entity and headcount?
-5. **Big upcoming events.** Equipment purchases, a second location, a buyout of a partner, or a child starting college.
+1. **Cash position.** Is your operating reserve still right for your payroll and customer payment patterns?
+2. **Tax projection.** What do you expect to owe this year, and is the tax reserve funded?
+3. **Allocation drift.** Has any asset class moved meaningfully away from your target?
+4. **Retirement contributions.** Are you using the plan available to you, and does it still fit your entity and headcount?
+5. **Big upcoming events.** Equipment purchases, a second location, a partner buyout, or a family milestone.
 
-Because our bundled services run at a fixed monthly fee, this review is part of the relationship, not a separate invoice you hesitate to open. The same team that keeps your books and runs payroll sees the whole picture, so nobody has to guess at what your company can spare.
+Because our bundled services run at a fixed monthly fee, this review is part of the relationship rather than a separate bill to worry about. The same team that handles your books, payroll, and taxes sees the whole picture, so planning stays coordinated and stress-free.
 
-## Common Questions
+If your investments have been on autopilot while your business changed, a short conversation can show where to start. [Schedule a portfolio and cash-flow review with our team](/contact) in Lee's Summit.
 
-**How often should a business owner rebalance a portfolio?**
-
-Most owners do well with one scheduled review per year, plus a check whenever an asset class drifts more than 5 percentage points from target. Pair the review with your tax projection so you can pick the lowest-cost way to rebalance, such as redirecting contributions or trading inside a retirement account.
-
-**Should I keep extra cash in my business instead of investing?**
-
-Usually yes, up to a point. A reserve of three to six months of payroll, sub payments, and fixed costs protects you when GCs pay late. Money beyond that cushion and your tax reserve is a better fit for the long-term portfolio.
-
-**Does a balanced investment portfolio look different for a business owner?**
-
-Often it does. Your company is already a large, concentrated bet on the local economy, so many owners hold a more conservative mix or a larger cash reserve than a salaried employee of the same net worth. The right split depends on income stability, debt, and your exit timeline.
-
-If your investments have been on autopilot while your business changed, a short conversation can show you where the drift is and what it would cost to fix. [Contact Parker Swearngin LLC](/contact) to schedule a review with our Lee's Summit team.
+*This article is general information and not tax, legal, or investment advice. Rules and limits change, so confirm current details with the IRS or a qualified professional before acting. Parker Swearngin LLC does not recommend specific securities.*
