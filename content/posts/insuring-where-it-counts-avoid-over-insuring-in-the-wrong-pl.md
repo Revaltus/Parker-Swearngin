@@ -15,6 +15,7 @@ secondary_keywords: ["types of insurance for financial protection", "business in
 canonical_url: https://parkerswearngin.com/resources/insuring-where-it-counts-avoid-over-insuring-in-the-wrong-pl
 schema_markup: "FAQPage"
 answer_block: "You need enough insurance that your largest realistic loss would not wipe out your net worth or stop payroll. Compare your fixed monthly costs and available cash to the cost of one serious claim, insure the gap, and carry smaller risks yourself through higher deductibles."
+faq_block: [{"question":"How much insurance coverage do you need for a service business?","answer":"Enough that your largest realistic loss would not erase your net worth or stop payroll. Compare your fixed monthly costs and available cash to the impact of one serious injury, accident, or equipment loss. Insure the gap, and carry smaller, predictable risks yourself through higher deductibles. Our firm can help you size that."},{"question":"Is it better to have a higher deductible?","answer":"Often it can be, if you have the cash to cover it comfortably. A higher deductible usually lowers the premium, but you take on more of each claim. The test is whether one claim at that deductible would strain your cash flow or payroll. If it would not, a higher deductible may make sense."},{"question":"Are business insurance premiums tax deductible?","answer":"Premiums for many business policies, such as general liability, property, commercial auto, and workers' compensation, are generally deductible as ordinary business expenses. Life insurance premiums are generally not deductible when you or the business benefit from the policy. Rules change, so our firm can help confirm what applies to you."},{"question":"Does an LLC or S-corp remove the need for liability coverage?","answer":"No. An entity can help separate business and personal liabilities, but it does not replace insurance. It generally does not shield you from your own negligence or from personal guarantees you sign on loans and leases. Our Entity Type Analysis looks at structure and coverage together."},{"question":"What is an insurance needs analysis?","answer":"It is a review that matches your policies to the losses they protect against. You gather your balance sheet, cash flow, policy declaration pages, customer contract requirements, and personal guarantees, then ask whether each loss could be paid from cash. Losses you can absorb may need less coverage. Larger ones may need higher limits."},{"question":"Should I buy an umbrella policy?","answer":"An umbrella policy adds liability protection above your primary policies and is often a cost-effective way to raise total limits. Whether it fits depends on your net worth, contracts, and risk. Ask your insurance agent to quote it alongside higher primary limits, and our team can help you weigh the options."}]
 ---
 Many owners can name every policy they carry and still wonder whether the coverage fits the business. That is completely understandable. Renewals arrive, premiums get paid, and the bigger picture rarely gets a close look.
 
@@ -104,3 +105,24 @@ If your books are behind, the exercise stalls. Clean, current numbers are the fo
 If you want a second set of eyes on how your coverage lines up with your net worth and cash flow, the team at Parker Swearngin LLC will walk through your policies, your books, and your tax picture together. Our CPA-led advisory work comes bundled into a fixed monthly fee, so there are no billing surprises along the way. [Contact us](/contact) to schedule a conversation about your coverage and your next steps.
 
 *This article is general educational information, not tax, legal, or insurance advice. Rules change and every situation is different, so please confirm details with our firm, your insurance agent, and your attorney, and review current guidance from the IRS and the SBA.*
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: How much insurance coverage do you need for a service business?**
+A: Enough that your largest realistic loss would not erase your net worth or stop payroll. Compare your fixed monthly costs and available cash to the impact of one serious injury, accident, or equipment loss. Insure the gap, and carry smaller, predictable risks yourself through higher deductibles. Our firm can help you size that.
+
+**Q: Is it better to have a higher deductible?**
+A: Often it can be, if you have the cash to cover it comfortably. A higher deductible usually lowers the premium, but you take on more of each claim. The test is whether one claim at that deductible would strain your cash flow or payroll. If it would not, a higher deductible may make sense.
+
+**Q: Are business insurance premiums tax deductible?**
+A: Premiums for many business policies, such as general liability, property, commercial auto, and workers' compensation, are generally deductible as ordinary business expenses. Life insurance premiums are generally not deductible when you or the business benefit from the policy. Rules change, so our firm can help confirm what applies to you.
+
+**Q: Does an LLC or S-corp remove the need for liability coverage?**
+A: No. An entity can help separate business and personal liabilities, but it does not replace insurance. It generally does not shield you from your own negligence or from personal guarantees you sign on loans and leases. Our Entity Type Analysis looks at structure and coverage together.
+
+**Q: What is an insurance needs analysis?**
+A: It is a review that matches your policies to the losses they protect against. You gather your balance sheet, cash flow, policy declaration pages, customer contract requirements, and personal guarantees, then ask whether each loss could be paid from cash. Losses you can absorb may need less coverage. Larger ones may need higher limits.
+
+**Q: Should I buy an umbrella policy?**
+A: An umbrella policy adds liability protection above your primary policies and is often a cost-effective way to raise total limits. Whether it fits depends on your net worth, contracts, and risk. Ask your insurance agent to quote it alongside higher primary limits, and our team can help you weigh the options.
