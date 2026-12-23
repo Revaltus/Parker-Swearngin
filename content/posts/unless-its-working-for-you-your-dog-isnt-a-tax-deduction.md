@@ -15,6 +15,7 @@ secondary_keywords: ["service animal tax deduction", "guard dog business expense
 canonical_url: https://parkerswearngin.com/resources/unless-its-working-for-you-your-dog-isnt-a-tax-deduction
 schema_markup: "BlogPosting"
 answer_block: "A pet dog is a personal expense and cannot be deducted. Dog costs are deductible only when the dog works for a business, such as a guard dog at an equipment yard, or when it is a qualifying service animal for a person with a disability, which falls under medical expenses if you itemize and exceed 7.5 percent of AGI."
+faq_block: [{"question":"Can I deduct dog food if my dog stays at my business?","answer":"Possibly, if the dog has a real job there, such as guarding an equipment yard or shop after hours. Food, veterinary care, and training for a working guard dog may be deductible business expenses. Food for a pet that simply keeps you company at the office is a personal cost."},{"question":"Is the family dog ever a tax deduction?","answer":"No. The IRS treats a pet as a personal expense, like groceries or utilities. Food, vet visits, grooming, boarding, and pet insurance for a dog that lives in your home are not deductible, and a dog is not a dependent."},{"question":"Is a service animal tax deduction available for an emotional support dog?","answer":"IRS Publication 502 refers to guide dogs and other animals that assist people with visual, hearing, or other physical disabilities. Emotional support animals are a grayer area and depend on the facts and documentation. You would also need to itemize and exceed the AGI threshold for medical expenses."},{"question":"How do service animal costs work as medical expenses?","answer":"Publication 502 allows the cost of buying, training, and maintaining a service animal to be included as medical expenses. You must itemize, and only total medical expenses above 7.5 percent of adjusted gross income are deductible. Our firm can help you review your documentation."},{"question":"Can I deduct a dog for a home-based business?","answer":"Rarely. A dog that lives in your home and also guards your property has significant personal use. A deduction generally needs a clear business purpose, a business location, and an honest allocation between business and personal use."},{"question":"What records should I keep for a working dog expense?","answer":"Keep invoices that name the business, a short written statement of the dog's purpose, support for the security need such as police reports or insurance notices, a dedicated account in your books, and a simple usage log if the dog has mixed use."},{"question":"What about breeding or working dogs as a business?","answer":"Herding, detection, and breeding dogs can be part of a real business if you operate with a genuine profit motive. The IRS looks at factors such as separate books, a business plan, and whether the activity shows a profit in at least three of the last five years."},{"question":"Can Parker Swearngin LLC help me decide what belongs on my return?","answer":"Yes. Our team works with Kansas City area business owners on business tax, accounting, and advisory questions, including entity type analysis and accounting system setup. We can review your situation and help you document expenses properly."}]
 ---
 Every spring, someone in a Lee's Summit driveway asks their accountant the same question with a straight face: "Can I write off the dog?" The answer for the family pet is no. But a few narrow situations do exist where dog costs reduce your tax bill, and they tend to show up in businesses with something worth protecting, like an equipment yard, a shop full of tools, or a trailer of materials.
 
@@ -91,3 +92,30 @@ This is also where bookkeeping pays off. When your transactions are classified e
 If you run a service-based business in Lee's Summit or anywhere in the KC metro and you are wondering whether a dog, a piece of equipment, or any other cost belongs on your return, our firm can review your situation and talk through what documentation makes sense. [Schedule a conversation with Parker Swearngin LLC](/contact) before your next filing deadline.
 
 *This content is for general information only and is not tax, legal, or accounting advice. Tax rules change and depend on individual facts, so please consult a qualified professional about your situation.*
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Can I deduct dog food if my dog stays at my business?**
+A: Possibly, if the dog has a real job there, such as guarding an equipment yard or shop after hours. Food, veterinary care, and training for a working guard dog may be deductible business expenses. Food for a pet that simply keeps you company at the office is a personal cost.
+
+**Q: Is the family dog ever a tax deduction?**
+A: No. The IRS treats a pet as a personal expense, like groceries or utilities. Food, vet visits, grooming, boarding, and pet insurance for a dog that lives in your home are not deductible, and a dog is not a dependent.
+
+**Q: Is a service animal tax deduction available for an emotional support dog?**
+A: IRS Publication 502 refers to guide dogs and other animals that assist people with visual, hearing, or other physical disabilities. Emotional support animals are a grayer area and depend on the facts and documentation. You would also need to itemize and exceed the AGI threshold for medical expenses.
+
+**Q: How do service animal costs work as medical expenses?**
+A: Publication 502 allows the cost of buying, training, and maintaining a service animal to be included as medical expenses. You must itemize, and only total medical expenses above 7.5 percent of adjusted gross income are deductible. Our firm can help you review your documentation.
+
+**Q: Can I deduct a dog for a home-based business?**
+A: Rarely. A dog that lives in your home and also guards your property has significant personal use. A deduction generally needs a clear business purpose, a business location, and an honest allocation between business and personal use.
+
+**Q: What records should I keep for a working dog expense?**
+A: Keep invoices that name the business, a short written statement of the dog's purpose, support for the security need such as police reports or insurance notices, a dedicated account in your books, and a simple usage log if the dog has mixed use.
+
+**Q: What about breeding or working dogs as a business?**
+A: Herding, detection, and breeding dogs can be part of a real business if you operate with a genuine profit motive. The IRS looks at factors such as separate books, a business plan, and whether the activity shows a profit in at least three of the last five years.
+
+**Q: Can Parker Swearngin LLC help me decide what belongs on my return?**
+A: Yes. Our team works with Kansas City area business owners on business tax, accounting, and advisory questions, including entity type analysis and accounting system setup. We can review your situation and help you document expenses properly.
