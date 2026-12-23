@@ -15,6 +15,7 @@ secondary_keywords: ["cost of buying vs renting a home", "is renting better than
 canonical_url: https://parkerswearngin.com/resources/do-the-math-behind-renting-vs-buying-a-home
 schema_markup: "FAQPage"
 answer_block: "Buying and renting can compare closely in the early years. The better choice depends on your cash reserves, how lenders view your business income, the tax rules that apply to you, and how long you plan to stay."
+faq_block: [{"question":"Is renting better than buying a home?","answer":"Not automatically. In the early years, buying and renting can cost similar amounts once you count interest, taxes, insurance, maintenance, and the return on your down payment cash. Buying tends to look stronger the longer you stay, as long as you keep enough cash in reserve. Our team can help you review your own situation."},{"question":"How much should I put down if I own a business?","answer":"There is no single right amount. A helpful guide is to keep a healthy reserve of personal and business fixed costs after the down payment. Larger down payments can lower borrowing costs, while smaller ones keep cash available for the business. Our firm can help you weigh those trade-offs."},{"question":"Does the mortgage interest deduction make buying worth it?","answer":"Usually not on its own. The deduction only helps if you itemize, and whether that beats the standard deduction depends on your filing status and other deductions. Rules and limits change, so check IRS.gov for the current year. Treat any tax savings as a possible bonus."},{"question":"How do lenders view self-employed income?","answer":"Requirements vary by lender and loan program. Many review tax returns over a period of years and focus on net income after deductions. Because tax planning can lower taxable income, it helps to coordinate with our firm well before you apply for a mortgage."},{"question":"Can I use business funds for a down payment?","answer":"Business funds generally have to leave the company as wages or distributions first, which can carry tax consequences depending on your entity type. Our team can help you plan the timing and method so the purchase fits your overall tax and cash flow picture."},{"question":"How long should I plan to stay in a home before buying makes sense?","answer":"Buying involves costs at purchase and at sale, so a longer stay generally gives those costs more time to spread out. The break-even point depends on your rate, price, and local rents. If your business plans could change soon, renting may offer useful flexibility."},{"question":"Can I deduct a home office as a business owner?","answer":"Some home office costs may be deductible if you use a dedicated space for business, and the rules can differ for renters and owners. Review current guidance on IRS.gov, and our firm can help you determine whether it applies to you."},{"question":"How can Parker Swearngin LLC help with a home purchase decision?","answer":"Our CPA-led team looks at your personal financial statement, business cash flow, entity structure, and tax picture together. We offer bundled services at a fixed monthly fee, so you get close analysis and personal attention with no billing surprises."}]
 ---
 Many business owners start the housing question with the monthly payment. A mortgage payment next to a rent payment can look like an easy call in either direction, especially once equity enters the conversation. The fuller picture also includes what the purchase does to your balance sheet and your cash flow. To weigh buying vs renting a home financially, it helps to treat it the way our team treats any large commitment: as a line on your personal financial statement.
 
@@ -104,3 +105,30 @@ Then run a monthly stress test. Take the full cost of ownership and ask whether 
 If you are weighing a purchase, our firm can help you look at your personal financial statement, your business cash flow, and your tax picture together. Our team brings close analysis and personal attention to every client, with bundled services at a fixed monthly fee so there are no billing surprises. [Schedule a home-purchase planning conversation with Parker Swearngin LLC](/contact).
 
 *This article is for general educational purposes and is not tax, legal, or financial advice. Tax rules, limits, and lending requirements change, and every situation is different. Please confirm current rules at IRS.gov and talk with our firm before making decisions.*
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Is renting better than buying a home?**
+A: Not automatically. In the early years, buying and renting can cost similar amounts once you count interest, taxes, insurance, maintenance, and the return on your down payment cash. Buying tends to look stronger the longer you stay, as long as you keep enough cash in reserve. Our team can help you review your own situation.
+
+**Q: How much should I put down if I own a business?**
+A: There is no single right amount. A helpful guide is to keep a healthy reserve of personal and business fixed costs after the down payment. Larger down payments can lower borrowing costs, while smaller ones keep cash available for the business. Our firm can help you weigh those trade-offs.
+
+**Q: Does the mortgage interest deduction make buying worth it?**
+A: Usually not on its own. The deduction only helps if you itemize, and whether that beats the standard deduction depends on your filing status and other deductions. Rules and limits change, so check IRS.gov for the current year. Treat any tax savings as a possible bonus.
+
+**Q: How do lenders view self-employed income?**
+A: Requirements vary by lender and loan program. Many review tax returns over a period of years and focus on net income after deductions. Because tax planning can lower taxable income, it helps to coordinate with our firm well before you apply for a mortgage.
+
+**Q: Can I use business funds for a down payment?**
+A: Business funds generally have to leave the company as wages or distributions first, which can carry tax consequences depending on your entity type. Our team can help you plan the timing and method so the purchase fits your overall tax and cash flow picture.
+
+**Q: How long should I plan to stay in a home before buying makes sense?**
+A: Buying involves costs at purchase and at sale, so a longer stay generally gives those costs more time to spread out. The break-even point depends on your rate, price, and local rents. If your business plans could change soon, renting may offer useful flexibility.
+
+**Q: Can I deduct a home office as a business owner?**
+A: Some home office costs may be deductible if you use a dedicated space for business, and the rules can differ for renters and owners. Review current guidance on IRS.gov, and our firm can help you determine whether it applies to you.
+
+**Q: How can Parker Swearngin LLC help with a home purchase decision?**
+A: Our CPA-led team looks at your personal financial statement, business cash flow, entity structure, and tax picture together. We offer bundled services at a fixed monthly fee, so you get close analysis and personal attention with no billing surprises.
