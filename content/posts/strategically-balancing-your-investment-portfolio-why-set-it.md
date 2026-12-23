@@ -19,7 +19,7 @@ faq_block: [{"question":"How often should a business owner review a balanced inv
 ---
 Running a service business in Kansas City is a full-time job. HVAC, drywall, concrete, and asphalt owners often open an investment account in a strong year, then spend the next several seasons focused on crews, bids, and customers. That is completely understandable. The challenge is that a balanced investment portfolio is not a one-time setup. Markets move the mix over time, so a periodic check-in keeps your risk where you intended it to be.
 
-This article outlines the tax and cash-flow framework that can sit around your investment decisions. It is general information, not advice about specific securities, and a licensed investment advisor should choose the funds. Our team's role is to help make sure the structure around those choices fits how a service business earns and spends money.
+Below, we walk through how to protect your cash, plan for taxes, and rebalance without an unwelcome surprise at filing time. We do not recommend specific securities, so a licensed investment advisor should choose the funds. What our team brings is the bigger picture: making sure your investments fit the way your business actually earns, spends, and pays its taxes.
 
 ## Why your portfolio drifts even when you do nothing
 
