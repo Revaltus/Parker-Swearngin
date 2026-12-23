@@ -15,6 +15,7 @@ secondary_keywords: ["car leasing tax deductions", "Section 179 vehicle deductio
 canonical_url: https://parkerswearngin.com/resources/auto-leasing-vs-buying-which-makes-more-sense
 schema_markup: "FAQPage"
 answer_block: "Buying often fits service businesses that drive high mileage, modify the vehicle, or can use a first-year Section 179 deduction. Leasing often fits when mileage is low, cash flow is tight, or the vehicle is mainly for the owner. Review mileage, taxable income, and cash flow with our team before you sign."
+faq_block: [{"question":"Can I deduct the full cost of a vehicle with Section 179?","answer":"It depends on the vehicle and your situation. Business use generally must be more than half, and you deduct only the business-use portion. Weight and vehicle type affect the limits, and your business income can cap the deduction. Our firm can confirm current IRS rules for your purchase."},{"question":"Is leasing a car cheaper than buying for a small business?","answer":"Leasing often has a lower monthly payment and a steadier, smaller yearly deduction. Buying often costs more each month but builds ownership value and may allow a larger first-year deduction. The better fit depends on mileage, wear, cash flow, and taxable income, which our team can review with you."},{"question":"What happens if I drive more miles than my lease allows?","answer":"Lease contracts charge a set amount for each mile over the allowance, due when you return the vehicle. For service businesses with heavy daily driving, that can add up. Reviewing expected mileage before signing helps you decide whether to buy or negotiate a higher allowance."},{"question":"Should I use the standard mileage rate or actual expenses?","answer":"The IRS updates the standard mileage rate periodically, and the method you choose in the first year can limit later options. On a leased vehicle, the standard mileage rate generally applies for the full lease term. Our firm can compare both methods for your situation."},{"question":"Does it matter if the vehicle is owned by my business or by me personally?","answer":"Yes. Ownership can affect how deductions, reimbursements, and personal use are handled, and it ties into your entity type. Our Entity Type Analysis looks at how your business is structured so the vehicle is handled in a way that fits your overall tax plan."},{"question":"Is personal use of a company vehicle taxable?","answer":"It can be. Personal use of a company-provided vehicle may have payroll and reporting implications, and a mileage log helps separate business and personal use. Our payroll and accounting teams can help set up tracking so your records are ready."},{"question":"What records should I keep for a business vehicle?","answer":"Keep the purchase or lease agreement, loan documents, and a mileage log showing business and personal use. Recording the vehicle properly in your books from the start supports your deduction. Our Accounting System Setup service can help you build a simple, reliable process."},{"question":"Can I get help deciding before I sign at the dealership?","answer":"Yes. Bring our firm the quote, your expected mileage, and your most recent return. Our team will walk through how leasing and buying fit your cash flow and taxes. Our clients pay a fixed monthly fee, so asking the question never leads to a surprise bill."}]
 ---
 Choosing a work vehicle is a big decision for any service business owner in KC. The old truck needs replacing, the schedule is full, and a monthly payment has to fit somewhere in the budget. It helps to know how each option affects your taxes and cash flow before you sign.
 
@@ -96,3 +97,30 @@ Because our clients pay a fixed monthly fee for accounting, payroll, and tax wor
 Before you sit down at a dealership, bring our firm the quote, your expected mileage, and your most recent return. Our team will walk through how a lease and a purchase fit your cash flow and tax picture, so you can decide with confidence. [Contact us](/contact) to set up a conversation.
 
 *This article is for general information only and is not tax, legal, or financial advice. Tax rules and limits change, so confirm current requirements at IRS.gov and talk with our firm before making a decision.*
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Can I deduct the full cost of a vehicle with Section 179?**
+A: It depends on the vehicle and your situation. Business use generally must be more than half, and you deduct only the business-use portion. Weight and vehicle type affect the limits, and your business income can cap the deduction. Our firm can confirm current IRS rules for your purchase.
+
+**Q: Is leasing a car cheaper than buying for a small business?**
+A: Leasing often has a lower monthly payment and a steadier, smaller yearly deduction. Buying often costs more each month but builds ownership value and may allow a larger first-year deduction. The better fit depends on mileage, wear, cash flow, and taxable income, which our team can review with you.
+
+**Q: What happens if I drive more miles than my lease allows?**
+A: Lease contracts charge a set amount for each mile over the allowance, due when you return the vehicle. For service businesses with heavy daily driving, that can add up. Reviewing expected mileage before signing helps you decide whether to buy or negotiate a higher allowance.
+
+**Q: Should I use the standard mileage rate or actual expenses?**
+A: The IRS updates the standard mileage rate periodically, and the method you choose in the first year can limit later options. On a leased vehicle, the standard mileage rate generally applies for the full lease term. Our firm can compare both methods for your situation.
+
+**Q: Does it matter if the vehicle is owned by my business or by me personally?**
+A: Yes. Ownership can affect how deductions, reimbursements, and personal use are handled, and it ties into your entity type. Our Entity Type Analysis looks at how your business is structured so the vehicle is handled in a way that fits your overall tax plan.
+
+**Q: Is personal use of a company vehicle taxable?**
+A: It can be. Personal use of a company-provided vehicle may have payroll and reporting implications, and a mileage log helps separate business and personal use. Our payroll and accounting teams can help set up tracking so your records are ready.
+
+**Q: What records should I keep for a business vehicle?**
+A: Keep the purchase or lease agreement, loan documents, and a mileage log showing business and personal use. Recording the vehicle properly in your books from the start supports your deduction. Our Accounting System Setup service can help you build a simple, reliable process.
+
+**Q: Can I get help deciding before I sign at the dealership?**
+A: Yes. Bring our firm the quote, your expected mileage, and your most recent return. Our team will walk through how leasing and buying fit your cash flow and taxes. Our clients pay a fixed monthly fee, so asking the question never leads to a surprise bill.
