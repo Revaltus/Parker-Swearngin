@@ -15,6 +15,7 @@ secondary_keywords: ["volunteer expenses tax deductible", "charitable mileage de
 canonical_url: https://parkerswearngin.com/resources/your-time-is-priceless-but-the-irs-wont-deduct-it-what-you-c
 schema_markup: "FAQPage"
 answer_block: "You cannot deduct the value of your volunteer time, but unreimbursed out-of-pocket costs for a qualified charity are deductible if you itemize. These include mileage at 14 cents per mile (or actual gas and oil), parking, tolls, supplies, and required uniforms. Keep a mileage log and, at $250 or more per charity, get a written acknowledgment."
+faq_block: [{"question":"Can I deduct the hours I volunteer at my normal billing rate?","answer":"No. The IRS does not allow a deduction for the value of your time or services, no matter how skilled the work or what you would normally charge. Only unreimbursed out-of-pocket costs tied directly to volunteer work for a qualified charity may be deductible, and only if you itemize."},{"question":"What is the charitable mileage rate?","answer":"The charitable rate is 14 cents per mile, set by statute and separate from the business mileage rate. You may instead deduct actual gas and oil if you keep fuel records. Parking and tolls can be added to either method. Confirm the current rate in IRS Publication 526."},{"question":"Do I need a letter from the charity for my volunteer expenses?","answer":"If your unreimbursed expenses for one organization total $250 or more, you need a written acknowledgment. It must describe your services and state whether you received anything in return. Below that amount, your own receipts and a dated mileage log are generally the records to keep."},{"question":"Which volunteer expenses can be deductible?","answer":"Unreimbursed costs directly connected to the volunteer work may qualify, including mileage or actual gas and oil, parking, tolls, supplies you buy for the charity, and uniforms the charity requires that are not suitable for everyday wear. Personal, living, and family expenses do not qualify."},{"question":"Does the organization have to be a qualified charity?","answer":"Yes. Generally, public charities, schools, and religious organizations qualify, while a neighbor's fundraiser or a personal crowdfunding page does not. The IRS Tax Exempt Organization Search tool can help you confirm an organization's status before you claim any costs."},{"question":"Can my business deduct volunteer work done by my company or employees?","answer":"Donated labor is not deductible as a charitable gift, and wages for employees volunteering on the clock are not a charitable deduction. Donated business property and sponsorships follow different rules. Our firm can help you decide how each type of cost should be treated."},{"question":"Do I have to itemize to benefit from volunteer deductions?","answer":"Yes. Volunteer expenses are itemized deductions, so they only help if your total itemized deductions exceed your standard deduction. Newer rules for certain cash gifts by non-itemizers apply to cash contributions, not volunteer mileage or supplies, so review current IRS guidance."},{"question":"How can our firm help with charitable giving and volunteer records?","answer":"Our team can review your records, discuss whether itemizing makes sense, and advise on accounting system setup so personal charitable costs stay separate from business accounts. Our bundled services come at a fixed monthly fee, so year-round questions come with no billing surprises."}]
 ---
 Hauling folding tables, running a concession stand, or sitting through board meetings for a Lee's Summit youth league takes real time and real generosity. The IRS does not allow a deduction for the value of that time. The gas you burn, the supplies you buy, and the uniform you pay for can be a different story, and many business owners miss those costs because they assume none of it counts.
 
@@ -113,3 +114,30 @@ If you own an S corporation or an LLC taxed as a partnership, your share of any 
 If you give time to a school, a league, or a charity board and want to know what belongs on your return, [contact our team](/contact) before year-end. Our seasoned tax professionals will review your situation, discuss whether itemizing makes sense, and help sort out where business, personal, and charitable spending belong. Our bundled services come at a fixed monthly fee, so you get year-round answers with no billing surprises.
 
 *This article is for general information only and is not tax, legal, or accounting advice. Tax rules change and depend on individual facts, so please confirm current requirements with the IRS or our firm before acting.*
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Can I deduct the hours I volunteer at my normal billing rate?**
+A: No. The IRS does not allow a deduction for the value of your time or services, no matter how skilled the work or what you would normally charge. Only unreimbursed out-of-pocket costs tied directly to volunteer work for a qualified charity may be deductible, and only if you itemize.
+
+**Q: What is the charitable mileage rate?**
+A: The charitable rate is 14 cents per mile, set by statute and separate from the business mileage rate. You may instead deduct actual gas and oil if you keep fuel records. Parking and tolls can be added to either method. Confirm the current rate in IRS Publication 526.
+
+**Q: Do I need a letter from the charity for my volunteer expenses?**
+A: If your unreimbursed expenses for one organization total $250 or more, you need a written acknowledgment. It must describe your services and state whether you received anything in return. Below that amount, your own receipts and a dated mileage log are generally the records to keep.
+
+**Q: Which volunteer expenses can be deductible?**
+A: Unreimbursed costs directly connected to the volunteer work may qualify, including mileage or actual gas and oil, parking, tolls, supplies you buy for the charity, and uniforms the charity requires that are not suitable for everyday wear. Personal, living, and family expenses do not qualify.
+
+**Q: Does the organization have to be a qualified charity?**
+A: Yes. Generally, public charities, schools, and religious organizations qualify, while a neighbor's fundraiser or a personal crowdfunding page does not. The IRS Tax Exempt Organization Search tool can help you confirm an organization's status before you claim any costs.
+
+**Q: Can my business deduct volunteer work done by my company or employees?**
+A: Donated labor is not deductible as a charitable gift, and wages for employees volunteering on the clock are not a charitable deduction. Donated business property and sponsorships follow different rules. Our firm can help you decide how each type of cost should be treated.
+
+**Q: Do I have to itemize to benefit from volunteer deductions?**
+A: Yes. Volunteer expenses are itemized deductions, so they only help if your total itemized deductions exceed your standard deduction. Newer rules for certain cash gifts by non-itemizers apply to cash contributions, not volunteer mileage or supplies, so review current IRS guidance.
+
+**Q: How can our firm help with charitable giving and volunteer records?**
+A: Our team can review your records, discuss whether itemizing makes sense, and advise on accounting system setup so personal charitable costs stay separate from business accounts. Our bundled services come at a fixed monthly fee, so year-round questions come with no billing surprises.
