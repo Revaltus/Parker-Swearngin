@@ -49,11 +49,11 @@ The table below is how we frame them with clients.
 
 Notice that the two columns on the right point in opposite directions. Over-insuring and under-insuring usually happen in the same business at the same time. The money goes to small, frequent, affordable risks, and the large ones stay thin.
 
-## A hypothetical example: an HVAC subcontractor
+## A common pattern: HVAC subcontractors
 
-Here is a hypothetical scenario, not a real client situation. Imagine an HVAC subcontractor with a small crew and a few service trucks. General contractors pay on progress billing, so receivables can take a while to arrive. The owner keeps a low deductible on the trucks and carries general liability limits that only match what a contract requires.
+HVAC subcontractors with a small crew and a few service trucks often share the same setup. General contractors pay on progress billing, so receivables can take a while to arrive. The owner keeps a low deductible on the trucks and carries general liability limits that only match what a contract requires.
 
-A minor fender bender would be easy to cover from cash, so a low deductible may be doing little for this owner. A serious injury claim is a different story. Defense costs alone could exceed the policy limit, and business assets, equipment, and home equity could be exposed.
+A minor fender bender is easy to cover from cash, so a low deductible often does little for these owners. A serious injury claim is a different story. Defense costs alone can exceed the policy limit, and business assets, equipment, and home equity can be exposed.
 
 The approach is to carry more of the small, predictable risk through higher deductibles, then talk with the agent about using any premium savings toward higher liability limits or an umbrella policy. Protection shifts to where the damage would actually be.
 
