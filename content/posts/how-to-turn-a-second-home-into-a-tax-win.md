@@ -47,9 +47,9 @@ Personal use is broader than "nights you slept there." A day counts as personal 
 
 Days you spend mainly fixing the place up or doing maintenance don't count, as long as the work fills most of the day. That distinction matters. Painting the deck for six hours is a repair day. Painting for an hour and fishing the rest of the afternoon is not. We suggest a simple shared calendar and a short note on each repair day, because the IRS asks for proof of days far more often than owners expect.
 
-## A hypothetical walk-through
+## How the rental math works
 
-Imagine a hypothetical owner who buys a lake condo, stays a handful of nights, and rents it out for much of the season. Personal use stays under the limit, so the IRS treats the condo as a rental property.
+When an owner stays a handful of nights and rents the place out for much of the season, personal use stays under the limit, so the IRS treats the home as a rental property.
 
 Only the rental share of expenses is deductible, based on rental days compared with total days of use. Depreciation applies to the building, not the land, and is spread over the property's recovery period. On paper, those deductions can exceed rental income and produce a loss. Before you count on that loss, read the next section.
 
