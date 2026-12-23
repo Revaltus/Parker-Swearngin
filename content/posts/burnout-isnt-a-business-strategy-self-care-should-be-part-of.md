@@ -39,7 +39,7 @@ None of these is a crisis on its own. When several pile up in the same quarter, 
 
 Some choices are small and reversible. Others lock you in for years. The second kind deserves your best hours, not your last ones on a Friday.
 
-Imagine a hypothetical concrete subcontractor who has just landed a bigger job. After a string of long days, a vehicle lease is offered late one evening and the paperwork gets signed quickly. It might turn out fine. A different approach, such as buying, might have fit better, and the tax treatment of a vehicle depends on the specifics. The point is that the comparison deserves a rested, unhurried look.
+Vehicle and equipment financing is a good example. Leasing and buying can be treated differently for tax purposes, and the right answer depends on the specifics of your business. Comparing them deserves a rested, unhurried look, not a quick signature at the end of a long day.
 
 The same goes for hiring your first office employee, taking on a new line of work, converting your entity, or opening a retirement plan. These are the questions our team works through with owners during business advisory conversations such as entity type analysis and retirement plan analysis. They go better when you show up with energy and a clear head.
 
