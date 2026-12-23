@@ -4,115 +4,95 @@ slug: auto-leasing-vs-buying-which-makes-more-sense
 date: 2026-10-06
 content_type: blog
 author: "Angela Parker"
-excerpt: "Should your HVAC, drywall, or concrete company lease or buy its next truck? A CPA-led look at mileage limits, Section 179, and cash flow, with real numbers."
+excerpt: "Should your HVAC, drywall, or concrete company lease or buy its next truck? A CPA-led look at mileage, Section 179, and cash flow to help you plan the decision."
 image: lease-vs-buy-work-truck-kansas-city.jpg
 image_alt: "Service business owner standing beside a work truck deciding whether to lease or buy"
 tags: ["Vehicle Taxes", "Section 179", "Service Businesses", "Cash Flow"]
 meta_title: "Lease vs Buy a Car for Your Kansas City Service Business"
-meta_description: "Lease vs buy a car for your service business: a CPA's look at Section 179, mileage limits, and cash flow so you pick the option that fits your numbers."
+meta_description: "Lease vs buy a car for your service business: how mileage, Section 179, and cash flow shape the decision, plus how our Kansas City team can help."
 target_keyword: "lease vs buy a car"
 secondary_keywords: ["car leasing tax deductions", "Section 179 vehicle deduction", "business vehicle purchase vs lease", "auto loan vs lease pros and cons", "lease vs buy a car for Service-based Businesses"]
 canonical_url: https://parkerswearngin.com/resources/auto-leasing-vs-buying-which-makes-more-sense
 schema_markup: "FAQPage"
-answer_block: "Buying usually wins for service businesses that drive more than 15,000 miles a year, modify the vehicle, or can use a large first-year Section 179 deduction. Leasing wins when mileage is low, cash is tight, or the vehicle is mainly for the owner. Run the numbers on mileage, taxable income, and cash flow before the dealership does it for you."
+answer_block: "Buying often fits service businesses that drive high mileage, modify the vehicle, or can use a first-year Section 179 deduction. Leasing often fits when mileage is low, cash flow is tight, or the vehicle is mainly for the owner. Review mileage, taxable income, and cash flow with our team before you sign."
 ---
-Most service business owners in KC don't choose a truck by running numbers. They choose it because the old one quit halfway through a job, and a dealership is offering a monthly payment that sounds manageable. Then the first tax season arrives, the mileage log is blank, and nobody can say whether leasing or buying was the better call.
+Choosing a work vehicle is a big decision for any service business owner in KC. The old truck needs replacing, the schedule is full, and a monthly payment has to fit somewhere in the budget. It helps to know how each option affects your taxes and cash flow before you sign.
 
-This post is the framework our CPA-led team walks through with HVAC, drywall, concrete, and asphalt subcontractors, plus engineers, vets, and other owner-operators around Lee's Summit. It starts with how you drive and how cash moves through your business. The sales pitch comes last.
+This is the framework our CPA-led team uses with HVAC, drywall, concrete, and asphalt subcontractors, plus engineers, veterinarians, and other owner-operators around Lee's Summit. We start with how you drive and how cash moves through your business.
 
 ## Start with miles, not the monthly payment
 
-Leases are priced around a mileage allowance, usually 10,000 to 15,000 miles a year. Service businesses blow past that without trying. A tech running service calls from Lee's Summit to Raymore, Blue Springs, and downtown KC can put 25,000 to 30,000 miles on a van in a year.
+Leases are priced around an annual mileage allowance, and the contract sets a charge for each mile over it. Service businesses with daily calls across Lee's Summit, Raymore, and the wider KC metro can add miles quickly. A low monthly payment can look different once excess mileage is part of the picture.
 
-Here is what that costs on a lease. Say you drive 28,000 miles a year against a 12,000-mile allowance, over a 36-month term. That is 48,000 excess miles. At a typical overage charge of 25 cents a mile, you owe about $12,000 at turn-in. The low monthly payment stops looking low.
-
-The second question is what you do to the vehicle. Ladder racks, shelving, a company wrap, and a bed full of drywall all leave marks. Lessors charge for wear beyond "normal," and a work truck has a different idea of normal than a sales car. If the vehicle earns its living on a job site, ownership usually fits better. If it mostly carries you to estimates and client meetings, leasing gets more interesting.
+The second question is how the vehicle will be used. Ladder racks, shelving, a company wrap, and loads of materials all leave wear, and lease contracts define acceptable wear. If the vehicle works hard on job sites, ownership often fits better. If it mostly carries you to estimates and client meetings, leasing becomes more attractive.
 
 ## What buying does for your taxes
 
-When you buy a vehicle for the business, you recover its cost through depreciation. You can also use the standard mileage rate instead, which the IRS resets each year (70 cents per mile for 2025). You pick one method per vehicle, and your first-year choice limits your later options.
+When you buy a vehicle for the business, you generally recover its cost through depreciation. Instead, you may be able to use the standard mileage rate, which the IRS updates periodically. The method you choose in the first year can limit your options later.
 
-The Section 179 vehicle deduction is where buying can pull ahead. It lets you deduct a large part of the purchase price in the first year instead of spreading it over several. The rules matter, though:
+The Section 179 deduction is where buying can pull ahead, because it may allow a larger share of the cost to be deducted in the first year. The rules matter:
 
-- **Business use must be above 50%.** You deduct only the business percentage, and you need a mileage log to back it up.
-- **Weight changes everything.** Passenger cars face annual depreciation caps that hold first-year write-offs to roughly $12,000 to $20,000 in recent years, depending on bonus depreciation. SUVs over 6,000 pounds gross vehicle weight face a separate Section 179 cap in the low $30,000s. Heavy pickups with a bed of at least six feet and cargo vans without rear seating generally escape those caps.
-- **Your income limits the deduction.** Section 179 cannot create a loss beyond your business's taxable income for the year.
-- **Recapture is real.** If business use later drops to 50% or below, part of the deduction can come back as income.
+- **Business use must be more than half.** You deduct only the business-use portion, and a mileage log supports it.
+- **Vehicle type matters.** Passenger cars and lighter SUVs face annual limits. Heavier vehicles, such as certain pickups and cargo vans, are often treated differently.
+- **Taxable income matters.** Section 179 is generally limited by your business income for the year.
+- **Recapture can apply.** If business use later falls too low, part of the deduction may come back as income.
 
-Bonus depreciation rules have also shifted in recent years, so the first-year number depends on the date you place the vehicle in service. [IRS Publication 946](https://www.irs.gov/publications/p946) lays out the Section 179 and depreciation mechanics. Confirm current limits with us before you sign anything.
+Section 179 and bonus depreciation limits have changed in recent years, and the timing of when the vehicle is placed in service matters. [IRS Publication 946](https://www.irs.gov/publications/p946) explains the mechanics, and our firm can confirm the current rules for your situation.
 
 ## What leasing does for your taxes
 
-Lease payments are deductible in proportion to business use. If you use the vehicle 90% for business and pay $850 a month, you deduct $9,180 for the year. The deduction is smooth and predictable, with no big first-year swing.
+Lease payments are generally deductible in proportion to business use. The deduction tends to be steady from year to year, without a large first-year swing.
 
-Two details trip people up. First, on higher-value vehicles the IRS requires a small "inclusion amount" added back to income, which trims the deduction. Second, if you use the standard mileage rate on a leased vehicle, you must stick with it for the whole lease term.
+Two details are worth knowing. On higher-value vehicles, the IRS may require an "inclusion amount" that reduces the lease deduction. And if you use the standard mileage rate on a leased vehicle, it generally applies for the whole lease term.
 
-The keyword "car leasing tax deductions" brings up plenty of claims that leasing is the better write-off. Usually it is the smaller one. Leasing wins on cash flow and simplicity, not on first-year deductions.
+When people search for car leasing tax deductions, they often find claims that leasing is the better write-off. In many cases the first-year deduction is smaller than with buying. Leasing's strengths are cash flow and simplicity.
 
 ## A $58,000 truck, bought and leased side by side
 
-Here is an illustration, not a quote. An HVAC company owner is looking at a $58,000 heavy-duty pickup that qualifies for full Section 179 treatment. Business use is 90%. Assume a combined federal and Missouri marginal rate of 30%, a 60-month loan at 7%, and a comparable 36-month lease.
+Here is a hypothetical, not a quote and not a real client story. Imagine an HVAC company owner weighing a heavy-duty pickup for daily service calls. Here is how the two paths might compare in general terms:
 
 | | Buy with a loan | Lease |
 |---|---|---|
-| Monthly payment | about $1,150 | about $850 |
-| Year-one payments | about $13,800 | $10,200 |
-| Year-one business deduction | up to $52,200 under Section 179 | $9,180 |
-| Estimated year-one tax savings at 30% | about $15,660 | about $2,754 |
-| Mileage limit | None | Typically 10,000 to 15,000 per year |
-| End of term | You own it | Return it, or buy at the residual |
+| Monthly payment | Often higher | Often lower |
+| First-year deduction | Potentially larger, if Section 179 or bonus depreciation applies | Spread evenly over the term |
+| Mileage | No contract limit | Limited by the lease allowance |
+| Wear and upfitting | Your decision | Governed by the lease terms |
+| End of term | You own the vehicle | Return it or buy it out |
 
-On paper, buying produces a much bigger first-year tax break. But a $15,660 tax savings still means you spent $52,200 to save it. The deduction only helps if you have taxable income to absorb it and the truck is something you would buy anyway.
+Buying may produce a larger first-year tax benefit, but a deduction is not a refund of the purchase price. It only helps if you have taxable income to use it and the vehicle is one you would buy anyway.
 
-Over the first three years, the lease costs about $30,600 and leaves you with nothing. The loan costs about $41,400 in payments over the same period, but you hold a truck that may still carry meaningful resale value. Heavy-duty trucks tend to hold value well, though that is a market bet and not a guarantee.
-
-The lender's rate matters too. The Federal Reserve's [G.19 consumer credit report](https://www.federalreserve.gov/releases/g19/current/) publishes what banks and finance companies are charging on new car loans, which makes a handy reality check before you accept the dealership's financing.
+Leasing keeps cash free and offers predictable payments, while buying builds ownership value that depends on the market when you sell. Financing terms matter too, so compare options before you accept the first offer. Lenders offer several programs, including SBA-backed loans for eligible equipment purchases, and [SBA.gov](https://www.sba.gov) is a good place to learn how they work.
 
 ## When leasing wins for a service business
 
 Leasing tends to be the better answer in a few specific situations:
 
-- **The vehicle is mostly for you, not the crew.** Owner and sales vehicles that stay under 15,000 miles a year fit a lease allowance comfortably.
-- **Cash is tight and the deduction can't be used.** If you had a thin year, a big Section 179 write-off may produce little benefit, and the lower payment frees up cash.
-- **You want a newer vehicle every three years.** Warranty coverage through the full term means fewer surprise repair bills.
-- **Income is uneven.** For owners who wait on slow-paying general contractors and progress billing, a fixed lower payment is easier to plan around than a loan payment that never shrinks.
+- **The vehicle is mostly for the owner or sales use.** Lower annual mileage fits a lease allowance comfortably.
+- **Cash flow is the priority.** If taxable income is limited, a large first-year deduction may offer little benefit, and a lower payment can free up cash.
+- **You like a newer vehicle on a regular cycle.** Warranty coverage through the term can mean fewer repair surprises.
+- **Income is uneven.** For owners who wait on progress billing and slower-paying customers, a predictable payment is easier to plan around.
 
 ## When buying wins
 
-Buying usually comes out ahead when the vehicle works hard. High mileage, upfitting, and a plan to run the truck for seven or eight years all favor ownership. It also fits a strong profit year when you want a legitimate deduction to offset income, as long as the purchase makes sense without the tax break.
+Buying often fits when the vehicle works hard. High mileage, custom upfitting, and a plan to keep the truck for many years all favor ownership. It can also suit a strong profit year, as long as the purchase makes sense on its own.
 
-A quick test: if you would buy this truck even if the deduction disappeared, the deduction is a bonus. If the deduction is the only reason, stop and rerun the numbers.
+A helpful test: if you would buy this vehicle even without the deduction, the deduction is a bonus. If the deduction is the only reason, it is worth pausing to revisit the plan with our team.
 
 ## Where the truck fits in your bigger financial plan
 
-A vehicle decision touches more than one line on your return. Our business advisory work around it usually covers four things.
+A vehicle decision touches more than one line on your return. Our business advisory and consulting work around it usually covers these areas:
 
-**Entity Type Analysis.** Whether the vehicle sits in your S corporation, your LLC, or your personal name changes how deductions, reimbursements, and personal use are handled. Getting that wrong can turn a deduction into a payroll tax issue.
+- **Entity Type Analysis.** Whether the vehicle is held by your S corporation, LLC, or personally can change how deductions, reimbursements, and personal use are handled.
+- **Accounting System Setup.** Recording the vehicle as an asset, along with the loan and a mileage log, keeps your books ready to support the deduction.
+- **Retirement Plan Analysis.** A vehicle payment competes with retirement contributions for the same dollars, so we look at both together.
+- **Credit Card Rewards.** The card you use for fuel, tires, and maintenance can matter, and we help you weigh rewards against interest costs.
 
-**Accounting System Setup.** A vehicle should be recorded as an asset, with the loan and mileage tracked in your books from day one. Clean records are what make the deduction hold up if the IRS ever asks.
+Two more items are worth planning for. Personal use of a company vehicle can have payroll tax implications, which is where our payroll services come in. Missouri also taxes vehicles as personal property, and lease contracts often pass that cost along, so read the paperwork closely.
 
-**Retirement Plan Analysis.** A $1,150 truck payment competes with a 401(k) or SEP contribution for the same dollars. We model both so you do not starve one to feed the other.
-
-**Credit Card Rewards.** If you are financing fuel, tires, or maintenance, the card you use for those expenses matters. Some rewards structures are worth building into the plan, others cost more in interest than they return.
-
-Missouri also taxes vehicles as personal property each year, and lease contracts usually pass that cost to you. Check the paperwork for who pays what before you sign.
-
-The point of bundling this into one conversation is predictability. Our clients pay a fixed monthly fee for accounting, payroll, and tax work, so asking "should I lease or buy?" never triggers an hourly bill. That openness is part of why our client base returns year after year.
-
-## Common Questions
-
-**Can I deduct the full cost of a vehicle with Section 179?**
-
-Only if it qualifies. Business use must exceed 50%, and you deduct only the business percentage. Heavy pickups and cargo vans generally avoid the annual caps that restrict passenger cars and SUVs. Your taxable business income also limits the deduction, so a slow year can shrink the benefit.
-
-**Is leasing a car cheaper than buying for a small business?**
-
-Leasing usually has the lower monthly payment and the smaller first-year deduction. Buying costs more per month but builds ownership value and can produce a larger write-off. The better choice depends on annual mileage, how much wear the vehicle takes, and whether you can use a big deduction this year.
-
-**What happens if I drive more miles than my lease allows?**
-
-You pay for each excess mile at turn-in, commonly 15 to 30 cents. Driving 16,000 miles a year over the allowance for three years at 25 cents a mile adds about $12,000. If your work routinely exceeds 15,000 miles a year, buying or negotiating a higher allowance upfront is usually the safer route.
+Because our clients pay a fixed monthly fee for accounting, payroll, and tax work, asking whether to lease or buy never leads to a surprise bill. That predictability is part of why our client base returns year after year.
 
 ## Run your numbers before you sign
 
-Before you sit down at a dealership, bring us the quote, your expected mileage, and last year's return. The team at Parker Swearngin will model the lease and the purchase against your actual cash flow and tax picture, then tell you plainly which one wins. [Contact us](/contact) to set up a conversation.
+Before you sit down at a dealership, bring our firm the quote, your expected mileage, and your most recent return. Our team will walk through how a lease and a purchase fit your cash flow and tax picture, so you can decide with confidence. [Contact us](/contact) to set up a conversation.
+
+*This article is for general information only and is not tax, legal, or financial advice. Tax rules and limits change, so confirm current requirements at IRS.gov and talk with our firm before making a decision.*
