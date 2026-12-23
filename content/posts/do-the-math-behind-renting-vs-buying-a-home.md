@@ -19,7 +19,7 @@ faq_block: [{"question":"Is renting better than buying a home?","answer":"Not au
 ---
 Many business owners start the housing question with the monthly payment. A mortgage payment next to a rent payment can look like an easy call in either direction, especially once equity enters the conversation. The fuller picture also includes what the purchase does to your balance sheet and your cash flow. To weigh buying vs renting a home financially, it helps to treat it the way our team treats any large commitment: as a line on your personal financial statement.
 
-This post walks through the main factors in a Lee's Summit and KC-area home decision, and where service business owners (HVAC companies, subcontractors, and other owner-operators with variable income) often want extra planning.
+If you own an HVAC company, work as a subcontractor, or run another business with income that rises and falls, that line matters even more. A purchase in Lee's Summit or elsewhere in KC has to work in your slowest months, not only your best ones.
 
 ## Start with your personal financial statement, not the listing
 
