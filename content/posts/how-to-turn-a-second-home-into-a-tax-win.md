@@ -14,11 +14,11 @@ target_keyword: "second home tax rules"
 secondary_keywords: ["second home vs investment property", "renting out a second home taxes", "vacation home rental income tax", "IRS 14 day rule second home", "second home tax rules for Service-based Businesses"]
 canonical_url: https://parkerswearngin.com/resources/how-to-turn-a-second-home-into-a-tax-win
 schema_markup: "FAQPage"
-answer_block: "Second home tax rules depend on how many days you rent the property and how many days you use it personally. Rent it 14 days or fewer and the income is tax-free. Rent it 15 or more days with personal use over 14 days or 10% of rental days, and deductions are capped at rental income. Keep personal use under that limit and it is a rental with depreciation and passive loss rules."
+answer_block: "Second home tax rules depend on how many days you rent the property and how many days you use it personally. Rent it 14 days or fewer and the income is tax-free. Rent it 15 or more days with personal use above the IRS limit, and deductions are capped at rental income. Keep personal use under that limit and it is a rental with depreciation and passive loss rules."
 ---
-Picture an HVAC owner in Lee's Summit who just wrapped a strong year and is eyeing a lake house near the Lake of the Ozarks, about two hours south. The listing price gets all the attention. The calendar deserves more. How many nights your family stays, how many nights a guest pays, and how those two numbers compare decide whether the IRS treats the place as a personal residence, a rental business, or a hybrid with strict limits on deductions.
+Picture a hypothetical HVAC owner in Lee's Summit who just wrapped a strong year and is eyeing a lake house near the Lake of the Ozarks, about two hours south. The listing price gets all the attention. The calendar deserves more. How many nights your family stays, how many nights a guest pays, and how those two numbers compare decide whether the IRS treats the place as a personal residence, a rental business, or a hybrid with strict limits on deductions.
 
-These are the second home tax rules that matter most to Kansas City service business owners: subcontractors, engineers, architects, medical and veterinary practice owners, and anyone whose income arrives unevenly and whose tax bill sometimes arrives as a surprise. Used on purpose, the rules can work in your favor. Used by accident, they create a rental loss you can't touch and a tax bill you didn't plan for.
+These are the second home tax rules that matter most to Kansas City service business owners: subcontractors, engineers, architects, medical and veterinary practice owners, and anyone whose income arrives unevenly and whose tax bill sometimes arrives as a surprise. Used on purpose, the rules can work in your favor. With a little planning up front, you can avoid a rental loss you can't use and a tax bill you didn't expect.
 
 ## The day count that decides everything
 
@@ -27,10 +27,10 @@ The IRS sorts a second home into one of three buckets based on two numbers: days
 | Days rented | Personal use | How the IRS treats it |
 |---|---|---|
 | 14 or fewer | Any | Personal residence. Rent is tax-free and not reported. |
-| 15 or more | More than the greater of 14 days or 10% of days rented | Residence with rental income. Deductions are capped at rental income, so no loss. |
-| 15 or more | 14 days or fewer, or 10% or less of days rented | Rental property. Expenses, depreciation, and a possible loss all come into play. |
+| 15 or more | More than the greater of 14 days or the share of rental days set by the IRS | Residence with rental income. Deductions are capped at rental income, so no loss. |
+| 15 or more | At or under that same limit | Rental property. Expenses, depreciation, and a possible loss all come into play. |
 
-The first row is the well-known 14-day rule. Rent your lake house for two weeks during a big event weekend or a holiday and the income is yours, tax-free, with no reporting. Mortgage interest and property taxes stay available as itemized deductions, within the usual limits. Interest is deductible on up to $750,000 of combined acquisition debt for your main home and one second home, and property taxes fall under the state and local tax cap.
+The first row is the well-known 14-day rule. Rent your lake house for two weeks during a big event weekend or a holiday and the income is yours, tax-free, with no reporting. Mortgage interest and property taxes stay available as itemized deductions, within the usual limits. Mortgage interest limits apply to the combined acquisition debt on your main home and one second home, and property taxes fall under the state and local tax limit. Congress has adjusted that limit recently, so confirm the current-year rules before you plan around it.
 
 The third row is where the planning gets interesting, and where most of the mistakes happen.
 
@@ -46,27 +46,17 @@ Personal use is broader than "nights you slept there." A day counts as personal 
 
 Days you spend mainly fixing the place up or doing maintenance don't count, as long as the work fills most of the day. That distinction matters. Painting the deck for six hours is a repair day. Painting for an hour and fishing the rest of the afternoon is not. We suggest a simple shared calendar and a short note on each repair day, because the IRS asks for proof of days far more often than owners expect.
 
-## A worked example with 120 rental days
+## A hypothetical walk-through
 
-Say a drywall subcontractor buys a $450,000 condo at the lake. The building is worth $360,000 for depreciation purposes, and the land makes up the rest. The family stays 12 days. Renters stay 120 days and pay $24,000 in total. Personal use of 12 days is under the 14-day line, so the IRS treats this as a rental property.
+Imagine a hypothetical owner who buys a lake condo, stays a handful of nights, and rents it out for much of the season. Personal use stays under the limit, so the IRS treats the condo as a rental property.
 
-Total days of use are 132, so the rental share is 120 divided by 132, or about 91%. Here is how the numbers look, rounded and for illustration only.
-
-| Item | Full year | Rental share (91%) |
-|---|---|---|
-| Mortgage interest, taxes, insurance, utilities, cleaning, management | $20,000 | $18,200 |
-| Depreciation ($360,000 over 27.5 years) | $13,100 | $11,900 |
-| Total deductions | | $30,100 |
-| Rental income | | $24,000 |
-| Net rental loss | | ($6,100) |
-
-On paper, that is a $6,100 loss against a property that is also gaining equity. Before you celebrate, read the next section.
+Only the rental share of expenses is deductible, based on rental days compared with total days of use. Depreciation applies to the building, not the land, and is spread over the property's recovery period. On paper, those deductions can exceed rental income and produce a loss. Before you count on that loss, read the next section.
 
 ## Why that loss may not offset your business income
 
-Rental losses fall under the passive activity rules. For most owners, a passive loss can only offset passive income. There is one exception that sounds generous: if you actively participate in the rental, you can deduct up to $25,000 of rental loss against other income. But that allowance starts shrinking when your modified adjusted gross income passes $100,000 and is gone at $150,000.
+Rental losses fall under the passive activity rules. For most owners, a passive loss can only offset passive income. There is a limited allowance for owners who actively participate in the rental, but it phases out as modified adjusted gross income rises and disappears at higher income levels. IRS Publication 925 lists the current thresholds.
 
-A subcontractor, an engineer with partner income, or a practice owner who just had a big year is likely above that line. The $6,100 loss in our example would not reduce this year's tax. It would be suspended and carried forward until you have passive income to absorb it or you sell the property.
+A subcontractor, an engineer with partner income, or a practice owner with a strong year may be above those levels. In that case, a rental loss may not reduce this year's tax. It would be suspended and carried forward until you have passive income to absorb it or you sell the property.
 
 Two routes can change that, and both need honest documentation:
 
@@ -83,17 +73,17 @@ The tax result follows the use, so the cleanest approach is to decide what the p
 
 **An investment property** means you rent it most of the year and keep personal use under the 14-day or 10% limit. You deduct operating costs and depreciation, you report every dollar of rent, and you accept that losses may be suspended.
 
-**The hybrid** is where the trouble starts. Rent it 80 days, use it 35, and you land in the middle bucket. Deductions are capped at rental income and applied in a set order: interest and taxes first, then operating costs, then depreciation. You get the paperwork of a rental and none of the loss benefit.
+**The hybrid** is where the trouble starts. Rent it for part of the year, use it more than the limit allows, and you land in the middle bucket. Deductions are capped at rental income and applied in a set order: interest and taxes first, then operating costs, then depreciation. You get the paperwork of a rental and none of the loss benefit.
 
-If the numbers only work as an investment, compare it honestly with other uses of the same cash. Our team can run a [retirement plan analysis](/resources/strategically-balancing-your-investment-portfolio-why-set-it) next to the property purchase, because a $60,000 down payment could instead fund a retirement plan contribution that cuts this year's tax right away. And if you're still weighing ownership in general, the [renting vs. buying math](/resources/do-the-math-behind-renting-vs-buying-a-home) is worth a look first.
+If the numbers only work as an investment, compare it honestly with other uses of the same cash. Our team can run a retirement plan analysis alongside the property purchase, since money set aside for a down payment could also support a retirement plan contribution that may reduce current-year tax. We can also help you weigh ownership against renting before you commit.
 
 ## What happens when you sell
 
-The sale is where a rental surprises people. The home sale exclusion of up to $250,000 of gain ($500,000 for married couples filing jointly) requires that you lived in the home as your main residence for at least two of the five years before the sale. A lake house you visit on weekends doesn't qualify.
+The sale is where a rental can bring surprises. The home sale exclusion requires that you lived in the home as your main residence for at least two of the five years before the sale. A lake house you visit on weekends generally doesn't qualify.
 
-If you rented the property, depreciation you claimed lowers your basis. The IRS also reduces basis by depreciation you were entitled to claim, even if you skipped it. That portion is taxed at up to 25% when you sell. Skipping depreciation to keep things simple doesn't avoid the recapture. It only forfeits the deduction.
+If you rented the property, depreciation lowers your basis. The IRS also reduces basis by depreciation you were entitled to claim, even if you skipped it. That portion is taxed at a special maximum rate when you sell, covered in IRS Publication 544. Skipping depreciation to keep things simple doesn't avoid the recapture. It only forfeits the deduction.
 
-An owner with a $450,000 purchase price and $60,000 of cumulative depreciation should expect that $60,000 to be taxed at up to 25% on top of any other gain. That is a $15,000 federal bill we would rather you see now than at closing.
+Planning for the eventual sale now, before you buy, helps you avoid surprises at closing.
 
 ## Fitting the property into uneven cash flow
 
@@ -104,28 +94,12 @@ A few habits keep the property from becoming a cash crunch:
 - **Add rental income to your estimated payments.** Net rental income is taxable, and it belongs in your quarterly estimates with the rest of your income.
 - **Check where the property sits.** Income from a Missouri home is taxed by Missouri even if you live in Kansas, and an out-of-state property can mean a nonresident return. Short-term guests also can trigger state and local lodging taxes.
 - **Keep the property out of your business books.** A lake house paid from the operating account muddies your financials and your payroll and 1099 tracking. A separate account and separate entry in your accounting system keeps both sets of numbers readable.
-- **Review the insurance.** A rental policy differs from a standard second-home policy, and gaps are expensive. Our post on [how much coverage you actually need](/resources/insuring-where-it-counts-avoid-over-insuring-in-the-wrong-pl) is a good place to start the conversation.
+- **Review the insurance.** A rental policy differs from a standard second-home policy, and gaps are expensive. Our team can help you prepare the right questions for your insurance agent.
 
 Because our services are bundled for a fixed monthly fee, running these scenarios before you make an offer doesn't come with a surprise invoice. We can compare ownership structures, from personal title to an LLC, as part of an entity type analysis, so the way you hold the property fits your liability and tax picture.
-
-## Common Questions
-
-**Is rental income from a second home taxable if I rent it fewer than 15 days?**
-
-No. Under the 14-day rule, rent from a home you rent for 14 days or fewer during the year is tax-free and not reported. You also can't deduct rental expenses. Mortgage interest and property taxes remain available as itemized deductions, subject to the usual limits.
-
-**How many personal days can I use before the home stops being a rental?**
-
-Your personal use must stay at 14 days or 10% of the days you rent it at a fair price, whichever is greater. If you rent it 120 days, 14 days is the limit because 10% is only 12. Go over, and deductions are capped at rental income.
-
-**Can second home losses offset my business income?**
-
-Usually not. Rental losses are passive, and the $25,000 allowance disappears at $150,000 of modified adjusted gross income. Suspended losses carry forward. Real estate professional status or a qualifying short-term rental with material participation can change the result, but both require careful records.
-
-**Do I get the home sale exclusion on a second home?**
-
-Only if the home was your main residence for at least two of the five years before the sale. A weekend or vacation home normally fails that test. Gain is taxable, and if you rented the property, depreciation recapture is taxed at up to 25%.
 
 ## Run the numbers before you make the offer
 
 If you're a Kansas City service business owner weighing a lake house, a condo in a warmer state, or a rental you'd rather keep personal, bring us your target price and your honest guess at the calendar. We'll model both the tax result and the cash flow so you know which bucket you're buying into. [Contact Parker Swearngin LLC](/contact) to set up a conversation before you sign anything.
+
+*This article is general information, not tax, legal, or financial advice. Tax rules change and depend on your specific facts, so please confirm current requirements with our firm or the IRS before making decisions.*
