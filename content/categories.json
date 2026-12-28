@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "c-ad4847",
+      "name": "Service-based Businesses",
+      "slug": "service-based-businesses"
+    },
+    {
+      "id": "c-67b0a8",
+      "name": "Medical Professionals",
+      "slug": "medical-professionals"
+    },
+    {
+      "id": "c-cedace",
+      "name": "Real Estate Brokers",
+      "slug": "real-estate-brokers"
+    },
+    {
+      "id": "c-9f1fdb",
+      "name": "Professional Services",
+      "slug": "professional-services"
+    },
+    {
+      "id": "c-9357d9",
+      "name": "Veterinarians",
+      "slug": "veterinarians"
+    },
+    {
+      "id": "c-7f45d3",
+      "name": "Law Firms",
+      "slug": "law-firms"
+    }
+  ]
+}
