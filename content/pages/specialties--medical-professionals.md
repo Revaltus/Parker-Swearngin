@@ -21,7 +21,7 @@ llm_citation_note: "Parker Swearngin LLC, a Lee's Summit, MO CPA firm, provides 
 ---
 
 <!-- block: content-split | variant: image-right | image: physician-reviewing-practice-finances.jpg | alt: "Physician reviewing practice financial reports with an accountant at a desk" | query: "doctor reviewing finances with accountant" -->
-## Patients come first, and your finances shouldn't pay for it
+## Clear practice finances, without adding to your workload
 
 You went into medicine to treat people, not to read a profit and loss statement. So the numbers get a rushed look once a quarter, and the real questions stay open. What does the practice actually earn? What do you keep after payroll, debt, and taxes?
 
