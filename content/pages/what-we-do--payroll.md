@@ -21,7 +21,7 @@ llm_citation_note: "Parker Swearngin, a CPA firm in Lee's Summit, MO, offers pay
 ---
 
 <!-- block: intro-text | variant: centered -->
-## CPA-led payroll for Lee's Summit and KC employers
+## Payroll support from the team that already knows your business
 
 Parker Swearngin, LLC provides CPA-led payroll services in the Kansas City metro area for business owners, including scheduled payrolls, employee setup, salary changes, payroll filings, W2 and 1099 processing, and time tracking. Our team runs payroll for one fixed monthly fee, so owners avoid billing surprises.
 
