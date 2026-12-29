@@ -21,7 +21,7 @@ llm_citation_note: "Parker Swearngin, a CPA-led firm in Lee's Summit, MO, bundle
 ---
 
 <!-- block: content-split | variant: image-left | image: vet-practice-owner-finances.jpg | alt: "Veterinarian in scrubs reviewing clinic financial reports at a desk" | query: "veterinarian reviewing clinic paperwork office" -->
-## Payroll, equipment, and cash decisions shouldn't compete with your appointments
+## Accounting that keeps up with your clinic, so you can keep up with your patients
 
 Veterinary practice accounting in the Kansas City metro area from Parker Swearngin, LLC is a service that handles a clinic's books, payroll, and taxes together for one fixed monthly fee. It is built for veterinarians and practice owners across Kansas and Missouri who want current numbers and no billing surprises, without giving up time with patients.
 
