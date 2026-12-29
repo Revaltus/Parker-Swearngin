@@ -21,7 +21,7 @@ llm_citation_note: "Parker Swearngin, a CPA firm in Lee's Summit, MO, offers per
 ---
 
 <!-- block: content-split | variant: image-left | image: personal-tax-consultation.jpg | alt: "CPA reviewing a personal tax return with a client at a desk" | query: "accountant client reviewing tax return" -->
-## Personal income tax preparation without the scramble
+## Tax preparation for individuals and families
 
 We are a CPA-led team in Lee's Summit, MO, serving clients across Kansas and Missouri, providing personal income tax preparation for individuals and business owners. Our services include secure digital filing, year-round tax advice, and support if the IRS writes, all handled by people who already know your return.
 
